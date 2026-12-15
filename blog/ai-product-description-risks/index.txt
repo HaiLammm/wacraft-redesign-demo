@@ -1,0 +1,275 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+a:I[7150,[],""]
+:HL["/wacraft-redesign-demo/_next/static/css/051e013d82aa914a.css","style"]
+:HL["/wacraft-redesign-demo/_next/static/css/b226f96221d35099.css","style"]
+0:{"P":null,"b":"pziktGtcweMMMs0kWV5LM","p":"/wacraft-redesign-demo","c":["","blog","ai-product-description-risks",""],"i":false,"f":[[["",{"children":["(ja)",{"children":["blog",{"children":[["slug","ai-product-description-risks","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true]}],["",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["(ja)",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wacraft-redesign-demo/_next/static/css/051e013d82aa914a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/wacraft-redesign-demo/_next/static/css/b226f96221d35099.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ja","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"charSet":"utf-8"}],["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0"}],["$","link",null,{"rel":"icon","href":"/assets/img/favicon.svg?v=20260728","type":"image/svg+xml"}],["$","link",null,{"rel":"alternate icon","href":"/assets/img/favicon1.jpg"}],["$","link",null,{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&family=Kosugi+Maru&family=M+PLUS+1p:wght@300;400;500;700&family=M+PLUS+Rounded+1c:wght@300;400;500;700&family=Shippori+Mincho:wght@400;700&family=Sawarabi+Mincho&family=Zen+Maru+Gothic:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/bootstrap/css/bootstrap.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/bootstrap-icons/bootstrap-icons.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/aos/aos.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/glightbox/css/glightbox.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/swiper/swiper-bundle.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/css/main.css?v=20261027"}]]}],["$","body",null,{"className":"index-page","suppressHydrationWarning":true,"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$L4","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$L5","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],{"children":["blog","$L6",{"children":[["slug","ai-product-description-risks","d"],"$L7",{"children":["__PAGE__","$L8",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
+c:I[4431,[],"OutletBoundary"]
+e:I[5278,[],"AsyncMetadataOutlet"]
+10:I[4431,[],"ViewportBoundary"]
+12:I[4431,[],"MetadataBoundary"]
+13:"$Sreact.suspense"
+4:["$","$L3",null,{}]
+5:[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]
+6:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+7:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$Ld",["$","$Le",null,{"promise":"$@f"}]]}]]}]
+9:["$","$1","h",{"children":[null,[["$","$L10",null,{"children":"$L11"}],null],["$","$L12",null,{"children":["$","div",null,{"hidden":true,"children":["$","$13",null,{"fallback":null,"children":"$L14"}]}]}]]}]
+15:I[9352,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],"default"]
+16:I[2619,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],"*"]
+b:[["$","$L15",null,{}],["$","header",null,{"id":"header","className":"header d-flex align-items-center fixed-top","children":["$","div",null,{"className":"container-fluid container-xl position-relative","children":["$","div",null,{"className":"header-shell d-flex align-items-center justify-content-between","children":[["$","$L16",null,{"href":"/","className":"logo d-flex align-items-center","children":["$","img",null,{"src":"/assets/img/logo.svg?v=20260728","alt":"WA+CRAFT logo","className":"logo-img"}]}],["$","nav",null,{"id":"navmenu","className":"navmenu","children":[["$","ul",null,{"children":[[["$","li","recruitment",{"children":["$","$L16",null,{"href":"/recruitment","className":"$undefined","children":"人材紹介・採用支援"}]}],["$","li","consulting",{"children":["$","$L16",null,{"href":"/consulting","className":"$undefined","children":"コンサルティング"}]}],["$","li","sales-crm",{"children":["$","$L16",null,{"href":"/sales-crm","className":"$undefined","children":"営業・CRM支援"}]}],["$","li","works",{"children":["$","$L16",null,{"href":"/works","className":"$undefined","children":"事例"}]}],["$","li","about",{"children":["$","$L16",null,{"href":"/about","className":"$undefined","children":"会社案内"}]}],["$","li","blog",{"children":["$","$L16",null,{"href":"/blog","className":"active","children":"ブログ"}]}]],["$","li",null,{"children":["$","$L16",null,{"href":"/contact","className":"nav-contact-btn","children":"お問い合わせ"}]}],["$","li",null,{"children":["$","$L16",null,{"href":"/en/blog/ai-product-description-risks/","className":"lang-switch","children":"English"}]}]]}],["$","i",null,{"className":"mobile-nav-toggle d-xl-none bi bi-list"}]]}]]}]}]}],["$","main",null,{"className":"main page-blog","children":[null,["$","section",null,{"className":"blog-details section","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック\",\"description\":\"商品説明文を生成AIで作るときの注意点を、誤情報、景品表示法・薬機法、著作権、情報漏えいの観点から解説。AIと人の5工程の分担、商品ジャンル別の点検方法、楽天・Amazon・Yahoo!ショッピングへ公開する前のチェックリストまで実務向けに整理します。\",\"datePublished\":\"2026-11-07T00:00:00.000Z\",\"dateModified\":\"2026-11-07T00:00:00.000Z\",\"inLanguage\":\"ja\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://wacraft-jp.com/blog/ai-product-description-risks/\"},\"url\":\"https://wacraft-jp.com/blog/ai-product-description-risks/\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://wacraft-jp.com/#organization\",\"name\":\"WA+CRAFT\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://wacraft-jp.com/#organization\",\"name\":\"WA+CRAFT\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://wacraft-jp.com/assets/img/logo.svg\"}},\"image\":[\"https://wacraft-jp.com/img/blog/ai-product-description-risks/thumbnail.jpg\"]}"}}],["$","div",null,{"className":"container","children":[[["$","nav",null,{"aria-label":"パンくずリスト","className":"blog-breadcrumb","children":["$","ol",null,{"children":[["$","li","/",{"children":["$","$L16",null,{"href":"/","children":"TOP"}]}],["$","li","/blog/",{"children":["$","$L16",null,{"href":"/blog/","children":"ブログ"}]}],["$","li","/blog/ai-product-description-risks/",{"children":["$","span",null,{"aria-current":"page","children":"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック"}]}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"TOP\",\"item\":\"https://wacraft-jp.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ブログ\",\"item\":\"https://wacraft-jp.com/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック\",\"item\":\"https://wacraft-jp.com/blog/ai-product-description-risks/\"}]}"}}]],["$","div",null,{"className":"blog-post-layout has-toc","children":[["$","aside",null,{"className":"blog-post-sidebar","children":["$","nav",null,{"aria-label":"目次","className":"blog-toc blog-toc-sticky","children":[["$","p",null,{"className":"blog-toc-title","children":"目次"}],["$","ul",null,{"children":[["$","li","商品説明文を生成aiで作るときの6つの注意点",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#商品説明文を生成aiで作るときの6つの注意点","children":[["$","span",null,{"className":"blog-toc-number","children":"1."}],["$","span",null,{"className":"blog-toc-text","children":"商品説明文を生成AIで作るときの6つの注意点"}]]}]}],"$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]}]]}]}],"$L27"]}]]}]]}]]}],"$L28","$L29","$L2a","$L2b"]
+34:I[1402,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],""]
+17:["$","li","スペック素材サイズの誤り",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#スペック素材サイズの誤り","children":[["$","span",null,{"className":"blog-toc-number","children":"1-1."}],["$","span",null,{"className":"blog-toc-text","children":"スペック・素材・サイズの誤り"}]]}]}]
+18:["$","li","根拠のない広告表現景品表示法",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#根拠のない広告表現景品表示法","children":[["$","span",null,{"className":"blog-toc-number","children":"1-2."}],["$","span",null,{"className":"blog-toc-text","children":"根拠のない広告表現（景品表示法）"}]]}]}]
+19:["$","li","効能安全性の過度な表現薬機法",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#効能安全性の過度な表現薬機法","children":[["$","span",null,{"className":"blog-toc-number","children":"1-3."}],["$","span",null,{"className":"blog-toc-text","children":"効能・安全性の過度な表現（薬機法）"}]]}]}]
+1a:["$","li","他社に似た文章著作権",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#他社に似た文章著作権","children":[["$","span",null,{"className":"blog-toc-number","children":"1-4."}],["$","span",null,{"className":"blog-toc-text","children":"他社に似た文章・著作権"}]]}]}]
+1b:["$","li","どの店でも同じ文章になる",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#どの店でも同じ文章になる","children":[["$","span",null,{"className":"blog-toc-number","children":"1-5."}],["$","span",null,{"className":"blog-toc-text","children":"どの店でも同じ文章になる"}]]}]}]
+1c:["$","li","未発表情報や社外秘を入力する",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#未発表情報や社外秘を入力する","children":[["$","span",null,{"className":"blog-toc-number","children":"1-6."}],["$","span",null,{"className":"blog-toc-text","children":"未発表情報や社外秘を入力する"}]]}]}]
+1d:["$","li","aiは元データにないことまで推論する",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiは元データにないことまで推論する","children":[["$","span",null,{"className":"blog-toc-number","children":"2."}],["$","span",null,{"className":"blog-toc-text","children":"AIは元データにないことまで推論する"}]]}]}]
+1e:["$","li","aiや外注に任せても表示の責任は販売者側に残る",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiや外注に任せても表示の責任は販売者側に残る","children":[["$","span",null,{"className":"blog-toc-number","children":"3."}],["$","span",null,{"className":"blog-toc-text","children":"AIや外注に任せても表示の責任は販売者側に残る"}]]}]}]
+1f:["$","li","景品表示法上の表示主体",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#景品表示法上の表示主体","children":[["$","span",null,{"className":"blog-toc-number","children":"3-1."}],["$","span",null,{"className":"blog-toc-text","children":"景品表示法上の表示主体"}]]}]}]
+20:["$","li","薬機法第66条の対象",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#薬機法第66条の対象","children":[["$","span",null,{"className":"blog-toc-number","children":"3-2."}],["$","span",null,{"className":"blog-toc-text","children":"薬機法第66条の対象"}]]}]}]
+21:["$","li","googleも公開前の点検と付加価値を求めている",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#googleも公開前の点検と付加価値を求めている","children":[["$","span",null,{"className":"blog-toc-number","children":"4."}],["$","span",null,{"className":"blog-toc-text","children":"Googleも公開前の点検と付加価値を求めている"}]]}]}]
+22:["$","li","aiで商品の説明をしてもらう方法",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiで商品の説明をしてもらう方法","children":[["$","span",null,{"className":"blog-toc-number","children":"5."}],["$","span",null,{"className":"blog-toc-text","children":"AIで商品の説明をしてもらう方法"}]]}]}]
+23:["$","li","商品説明文作成をaiと人でどう分担するか",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#商品説明文作成をaiと人でどう分担するか","children":[["$","span",null,{"className":"blog-toc-number","children":"6."}],["$","span",null,{"className":"blog-toc-text","children":"商品説明文作成をAIと人でどう分担するか"}]]}]}]
+24:["$","li","商品ジャンル別に点検レベルを変える",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#商品ジャンル別に点検レベルを変える","children":[["$","span",null,{"className":"blog-toc-number","children":"7."}],["$","span",null,{"className":"blog-toc-text","children":"商品ジャンル別に点検レベルを変える"}]]}]}]
+25:["$","li","公開前チェックリスト8項目",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#公開前チェックリスト8項目","children":[["$","span",null,{"className":"blog-toc-number","children":"8."}],["$","span",null,{"className":"blog-toc-text","children":"公開前チェックリスト8項目"}]]}]}]
+26:["$","li","wacraftに商品説明文の運用を相談する",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#wacraftに商品説明文の運用を相談する","children":[["$","span",null,{"className":"blog-toc-number","children":"9."}],["$","span",null,{"className":"blog-toc-text","children":"WA+CRAFTに商品説明文の運用を相談する"}]]}]}]
+27:["$","article",null,{"className":"blog-post","children":[["$","div",null,{"className":"blog-post-meta","children":[["$","span",null,{"className":"blog-post-badge","children":"AIエージェント"}],["$","span",null,{"children":["公開日：",["$","time",null,{"dateTime":"2026-11-07T00:00:00.000Z","children":"2026年11月7日"}]]}],["$","span",null,{"children":["更新日：",["$","time",null,{"dateTime":"2026-11-07T00:00:00.000Z","children":"2026年11月7日"}]]}]]}],["$","h1",null,{"id":"article-title","className":"blog-post-title","children":"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック"}],["$","figure",null,{"className":"blog-post-hero","children":["$","img",null,{"src":"/img/blog/ai-product-description-risks/thumbnail.jpg","alt":"商品説明文を生成AIで作るときの6つの注意点と、AIに任せる範囲、公開前チェックを示したアイキャッチ","width":1200,"height":675,"fetchPriority":"high","decoding":"async"}]}],["$","nav",null,{"aria-label":"目次","className":"blog-toc blog-toc-inline","children":[["$","p",null,{"className":"blog-toc-title","children":"目次"}],["$","ul",null,{"children":[["$","li","商品説明文を生成aiで作るときの6つの注意点",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#商品説明文を生成aiで作るときの6つの注意点","children":[["$","span",null,{"className":"blog-toc-number","children":"1."}],["$","span",null,{"className":"blog-toc-text","children":"商品説明文を生成AIで作るときの6つの注意点"}]]}]}],["$","li","スペック素材サイズの誤り",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#スペック素材サイズの誤り","children":[["$","span",null,{"className":"blog-toc-number","children":"1-1."}],["$","span",null,{"className":"blog-toc-text","children":"スペック・素材・サイズの誤り"}]]}]}],["$","li","根拠のない広告表現景品表示法",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#根拠のない広告表現景品表示法","children":[["$","span",null,{"className":"blog-toc-number","children":"1-2."}],["$","span",null,{"className":"blog-toc-text","children":"根拠のない広告表現（景品表示法）"}]]}]}],["$","li","効能安全性の過度な表現薬機法",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#効能安全性の過度な表現薬機法","children":[["$","span",null,{"className":"blog-toc-number","children":"1-3."}],["$","span",null,{"className":"blog-toc-text","children":"効能・安全性の過度な表現（薬機法）"}]]}]}],["$","li","他社に似た文章著作権",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#他社に似た文章著作権","children":[["$","span",null,{"className":"blog-toc-number","children":"1-4."}],["$","span",null,{"className":"blog-toc-text","children":"他社に似た文章・著作権"}]]}]}],["$","li","どの店でも同じ文章になる",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#どの店でも同じ文章になる","children":[["$","span",null,{"className":"blog-toc-number","children":"1-5."}],["$","span",null,{"className":"blog-toc-text","children":"どの店でも同じ文章になる"}]]}]}],["$","li","未発表情報や社外秘を入力する",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#未発表情報や社外秘を入力する","children":[["$","span",null,{"className":"blog-toc-number","children":"1-6."}],["$","span",null,{"className":"blog-toc-text","children":"未発表情報や社外秘を入力する"}]]}]}],["$","li","aiは元データにないことまで推論する",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiは元データにないことまで推論する","children":[["$","span",null,{"className":"blog-toc-number","children":"2."}],["$","span",null,{"className":"blog-toc-text","children":"AIは元データにないことまで推論する"}]]}]}],["$","li","aiや外注に任せても表示の責任は販売者側に残る",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiや外注に任せても表示の責任は販売者側に残る","children":[["$","span",null,{"className":"blog-toc-number","children":"3."}],["$","span",null,{"className":"blog-toc-text","children":"AIや外注に任せても表示の責任は販売者側に残る"}]]}]}],["$","li","景品表示法上の表示主体",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#景品表示法上の表示主体","children":[["$","span",null,{"className":"blog-toc-number","children":"3-1."}],["$","span",null,{"className":"blog-toc-text","children":"景品表示法上の表示主体"}]]}]}],["$","li","薬機法第66条の対象",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#薬機法第66条の対象","children":[["$","span",null,{"className":"blog-toc-number","children":"3-2."}],["$","span",null,{"className":"blog-toc-text","children":"薬機法第66条の対象"}]]}]}],["$","li","googleも公開前の点検と付加価値を求めている",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#googleも公開前の点検と付加価値を求めている","children":[["$","span",null,{"className":"blog-toc-number","children":"4."}],["$","span",null,{"className":"blog-toc-text","children":"Googleも公開前の点検と付加価値を求めている"}]]}]}],["$","li","aiで商品の説明をしてもらう方法",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiで商品の説明をしてもらう方法","children":[["$","span",null,{"className":"blog-toc-number","children":"5."}],["$","span",null,{"className":"blog-toc-text","children":"AIで商品の説明をしてもらう方法"}]]}]}],["$","li","商品説明文作成をaiと人でどう分担するか",{"className":"blog-toc-depth-2","children":"$L2c"}],"$L2d","$L2e","$L2f"]}]]}],"$L30","$L31","$L32","$L33"]}]
+28:["$","footer",null,{"id":"footer","className":"footer dark-background","children":[["$","div",null,{"className":"container footer-top","children":["$","div",null,{"className":"row gy-4","children":[["$","div",null,{"className":"col-lg-5 col-md-12 footer-about","children":["$","a",null,{"href":"/","className":"logo d-flex align-items-center flex-direction-column","children":["$","img",null,{"src":"/assets/img/logo.svg?v=20260728","alt":"WA+CRAFT logo","className":"logo-img"}]}]}],["$","div",null,{"className":"col-lg-2 col-6 footer-links","children":[["$","h4",null,{"children":"Menu"}],["$","ul",null,{"children":[["$","li","recruitment",{"children":["$","a",null,{"href":"/recruitment/","children":"人材紹介・採用支援"}]}],["$","li","consulting",{"children":["$","a",null,{"href":"/consulting/","children":"コンサルティング"}]}],["$","li","sales-crm",{"children":["$","a",null,{"href":"/sales-crm/","children":"営業・CRM支援"}]}],["$","li","works",{"children":["$","a",null,{"href":"/works/","children":"事例"}]}],["$","li","about",{"children":["$","a",null,{"href":"/about/","children":"会社案内"}]}],["$","li","blog",{"children":["$","a",null,{"href":"/blog/","children":"ブログ"}]}],["$","li","contact",{"children":["$","a",null,{"href":"/contact/","children":"お問い合わせ"}]}]]}]]}],["$","div",null,{"className":"col-lg-2 col-6 footer-links","children":[["$","h4",null,{"children":"実行サービス"}],["$","ul",null,{"children":[["$","li","ec",{"children":["$","a",null,{"href":"/solutions/#ec","children":"EC運営支援"}]}],["$","li","bpo",{"children":["$","a",null,{"href":"/solutions/#bpo","children":"BPO・業務改善支援"}]}],["$","li","marketing",{"children":["$","a",null,{"href":"/solutions/#marketing","children":"デジタルマーケティング支援"}]}],["$","li","video",{"children":["$","a",null,{"href":"/solutions/#video","children":"動画制作支援"}]}],["$","li","sales",{"children":["$","a",null,{"href":"/solutions/#sales","children":"Sales・CRM支援"}]}]]}]]}],["$","div",null,{"className":"col-lg-3 col-md-12 footer-contact text-center text-md-start","children":[["$","h4",null,{"children":"Contact"}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-geo-alt-fill me-2","aria-hidden":"true"}],"15 Ngo Thi Si Street, Ngu Hanh Son Ward, Da Nang City, Vietnam"]}],["$","p",null,{"className":"mt-4","children":[["$","i",null,{"className":"bi bi-telephone-fill me-2","aria-hidden":"true"}],["$","span",null,{"children":"+84 91 723 1967 (VN)"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-telephone-fill me-2","aria-hidden":"true"}],["$","span",null,{"children":"+81 70 9103 1967 (JP)"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-envelope-fill me-2","aria-hidden":"true"}],["$","a",null,{"href":"mailto:nomoto-t@wacraft-jp.com","children":"nomoto-t@wacraft-jp.com"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-globe me-2","aria-hidden":"true"}],"www.wacraft-jp.com"]}]]}]]}]}],["$","div",null,{"className":"container copyright text-center mt-4"}]]}]
+29:["$","$L16",null,{"href":"/contact/","className":"floating-contact-btn","aria-label":"Contact","children":["$","i",null,{"className":"bi bi-chat-dots-fill"}]}]
+2a:["$","a",null,{"href":"#","id":"scroll-top","className":"scroll-top d-flex align-items-center justify-content-center","children":["$","i",null,{"className":"bi bi-arrow-up-short"}]}]
+35:T71c,(function () {
+          const preloader = document.getElementById('preloader');
+          if (preloader) preloader.remove();
+
+          const body = document.body;
+          const toggleBtn = document.querySelector('.mobile-nav-toggle');
+          if (toggleBtn) {
+            toggleBtn.addEventListener('click', function () {
+              body.classList.toggle('mobile-nav-active');
+              toggleBtn.classList.toggle('bi-list');
+              toggleBtn.classList.toggle('bi-x');
+            });
+          }
+
+          document.querySelectorAll('#navmenu a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              if (body.classList.contains('mobile-nav-active') && toggleBtn) {
+                body.classList.remove('mobile-nav-active');
+                toggleBtn.classList.add('bi-list');
+                toggleBtn.classList.remove('bi-x');
+              }
+            });
+          });
+
+          const scrollTop = document.getElementById('scroll-top');
+          function syncScrollTop() {
+            if (!scrollTop) return;
+            scrollTop.classList.toggle('active', window.scrollY > 100);
+          }
+          if (scrollTop) {
+            scrollTop.addEventListener('click', function (e) {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            syncScrollTop();
+            document.addEventListener('scroll', syncScrollTop);
+          }
+
+          if (typeof AOS !== 'undefined') {
+            if (typeof AOS.refreshHard === 'function') {
+              AOS.refreshHard();
+            } else if (typeof AOS.refresh === 'function') {
+              AOS.refresh();
+            }
+          } else {
+            document.documentElement.classList.add('aos-ready');
+          }
+        })();2b:[["$","$L34",null,{"src":"/assets/vendor/bootstrap/js/bootstrap.bundle.min.js","strategy":"afterInteractive"}],["$","$L34",null,{"src":"/assets/vendor/aos/aos.js","strategy":"afterInteractive"}],["$","$L34",null,{"id":"site-init-blog-post","strategy":"afterInteractive","children":"$35"}]]
+2c:["$","a",null,{"href":"#商品説明文作成をaiと人でどう分担するか","children":[["$","span",null,{"className":"blog-toc-number","children":"6."}],["$","span",null,{"className":"blog-toc-text","children":"商品説明文作成をAIと人でどう分担するか"}]]}]
+2d:["$","li","商品ジャンル別に点検レベルを変える",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#商品ジャンル別に点検レベルを変える","children":[["$","span",null,{"className":"blog-toc-number","children":"7."}],["$","span",null,{"className":"blog-toc-text","children":"商品ジャンル別に点検レベルを変える"}]]}]}]
+2e:["$","li","公開前チェックリスト8項目",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#公開前チェックリスト8項目","children":[["$","span",null,{"className":"blog-toc-number","children":"8."}],["$","span",null,{"className":"blog-toc-text","children":"公開前チェックリスト8項目"}]]}]}]
+2f:["$","li","wacraftに商品説明文の運用を相談する",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#wacraftに商品説明文の運用を相談する","children":[["$","span",null,{"className":"blog-toc-number","children":"9."}],["$","span",null,{"className":"blog-toc-text","children":"WA+CRAFTに商品説明文の運用を相談する"}]]}]}]
+36:T4c27,<p>数百SKUの商品を扱っていると、商品説明文の未整備が積み上がりがちです。生成AIを使えば下書きは短時間で作れますが、実際に工数がかかるのは、仕様との照合や広告表現の点検、修正履歴の管理です。</p>
+<p>商品説明文を生成AIで作る際の注意点は、文章の品質だけではありません。<strong>生成AIは下書きを作れますが、公開内容に責任を持つのは販売者側です。</strong> AIが書いたか、外部の担当者が書いたかにかかわらず、販売ページに掲載する判断をした事業者には、表示内容を説明できる運用が求められます。</p>
+<p>本記事では、6つのリスクと対策、AIへの入力方法、AIエージェントと人の役割分担、商品ジャンル別の点検方法を整理します。基本的な役割設計については、<a href="https://wacraft-jp.com/blog/ai-agent-task-split/">AIエージェントに任せる業務と人が判断する業務</a>もあわせてご覧ください。</p>
+<h2 id="商品説明文を生成aiで作るときの6つの注意点"><span class="heading-number">1.</span>商品説明文を生成AIで作るときの6つの注意点</h2>
+<p>生成AIを使う上で注意したい点は、次の6つです。誤った商品情報、根拠のない広告表現、薬機法上の問題、他社文章との類似、独自情報の不足、機密情報の入力に注意する必要があります。</p>
+<table>
+<thead>
+<tr>
+<th>注意点</th>
+<th>何が起きるか</th>
+<th>対策</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>スペック・素材・サイズの誤り</td>
+<td>存在しない仕様や適合条件が加わる</td>
+<td>正規の元データと重要項目を照合する</td>
+</tr>
+<tr>
+<td>景品表示法</td>
+<td>効果や優位性を根拠なく断定する</td>
+<td>広告表現と根拠資料をひも付ける</td>
+</tr>
+<tr>
+<td>薬機法</td>
+<td>効能効果や安全性を過度に表現する</td>
+<td>禁止表現を定め、専門知識のある人が読む</td>
+</tr>
+<tr>
+<td>他社に似た文章・著作権</td>
+<td>特徴的な表現が他社ページと似る</td>
+<td>競合文章を入力せず、元データから作る</td>
+</tr>
+<tr>
+<td>独自情報がない</td>
+<td>どの商品にも当てはまる文章になる</td>
+<td>選び方や使用条件など固有情報を加える</td>
+</tr>
+<tr>
+<td>社外秘の入力</td>
+<td>未発表情報や個人情報が外部に出る</td>
+<td>入力可能なデータを事前に分類する</td>
+</tr>
+</tbody></table>
+<h3 id="スペック素材サイズの誤り"><span class="heading-number">1-1.</span>スペック・素材・サイズの誤り</h3>
+<p>生成AIは、不足している情報を「記載なし」のまま残さず、自然に見える内容で補うことがあります。単位の取り違え、梱包サイズと商品サイズの混同、画像からの素材推定、存在しない対応機種の追加などが典型例です。</p>
+<p>SKUごとに正規のデータソースを一つ定め、型番、素材、寸法、重量、数量、適合条件を別項目で管理します。元データにない内容は「記載不可」または「要点検」と出力させる設計が有効です。</p>
+<h3 id="根拠のない広告表現景品表示法"><span class="heading-number">1-2.</span>根拠のない広告表現（景品表示法）</h3>
+<p>生成AIは、「必ず」「最も」「業界No.1」「効果が続く」「他社より優れている」といった訴求表現を補うことがあります。しかし、自然な文章であることと、表示の根拠があることは別問題です。</p>
+<p>機能、効果、耐久性、優位性に関する文には、参照した試験資料や仕様書をひも付けます。根拠を示せない場合は、誇張を弱めるだけでなく、仕様として説明できる事実へ書き換える必要があります。</p>
+<h3 id="効能安全性の過度な表現薬機法"><span class="heading-number">1-3.</span>効能・安全性の過度な表現（薬機法）</h3>
+<p>化粧品や健康関連商品では、AIが商品の特徴を治療効果や安全性の保証へ変換するおそれがあります。例えば、使用感に関する情報から、症状の改善や効果の保証まで広げてしまうケースです。</p>
+<p>禁止語句の登録は一次的なフィルターにはなりますが、文脈全体の適否までは判断できません。該当商品では、対象分野を理解する担当者が全文を読み、判断が難しい場合は専門家へ相談してください。</p>
+<h3 id="他社に似た文章著作権"><span class="heading-number">1-4.</span>他社に似た文章・著作権</h3>
+<p>競合店舗の商品説明を入力し、「同じ意味で書き換える」と指示する運用は避けるべきです。言葉を一部置き換えても、特徴的な構成や表現が残る可能性があります。</p>
+<p>文化庁の「AIと著作権に関する考え方について」（令和6年3月15日）では、著作権侵害の検討において類似性と依拠性が論点として示されています。長い一文や特徴的な表現は完全一致検索などで見直し、メーカーや他社の文章ではなく、自社が利用できる商品データから作成します。</p>
+<h3 id="どの店でも同じ文章になる"><span class="heading-number">1-5.</span>どの店でも同じ文章になる</h3>
+<p>仕様が正しくても、一般的な形容詞だけを並べた説明では、購入判断に役立ちません。SKU名や色だけが違うページを大量に作ると、各ページの独自価値も弱くなります。</p>
+<p>適した利用者、適さない用途、サイズの選び方、使用条件、保管上の注意、バリエーション間の違いなどをデータとして追加します。「正しい文章」だけでなく、「その商品を選ぶために必要な文章」になっているかが重要です。</p>
+<h3 id="未発表情報や社外秘を入力する"><span class="heading-number">1-6.</span>未発表情報や社外秘を入力する</h3>
+<p>発売前の商品情報、原価、仕入条件、契約資料、顧客や従業員の個人情報を、管理ルールのないままAIへ入力してはいけません。利用環境や契約条件によって、データの保存・利用範囲も異なります。</p>
+<p>入力情報を「入力可」「匿名化が必要」「入力禁止」に分類し、利用できるデータソースを限定します。運用ルールや権限が曖昧なまま導入するリスクは、<a href="https://wacraft-jp.com/blog/ai-agent-failure-smb/">中小企業のAIエージェント導入が失敗する原因</a>でも解説しています。</p>
+<h2 id="aiは元データにないことまで推論する"><span class="heading-number">2.</span>AIは元データにないことまで推論する</h2>
+<p>AIの商品説明で注意したいのは、単純な誤記だけでなく、元データからの推論です。<a href="https://webtan.impress.co.jp/n/2024/10/16/47933">Web担当者Forumの2024年10月16日付の記事</a>では、Amazonの仕組みについて、仕様に直径があれば丸いテーブルだと推論し、シャツの画像から襟のスタイルを推論する例が紹介されています。生成した内容をそのままカタログに掲載できる点にも触れられており、見直す工程を飛ばそうと思えば飛ばせてしまいます。</p>
+<p>推論が正しい場合もありますが、根拠となる商品情報そのものとは区別しなければなりません。文章を「元データに直接記載された事実」と「AIが解釈・推論した内容」に分け、後者は仕様書や商品担当者と照合します。</p>
+<p>各文に「出典」「根拠データ」の項目を持たせると、元データにない内容を見つけやすくなります。裏付けられない推論は、自然に読める文章であっても削除するのが基本です。</p>
+<p><img src="/wacraft-redesign-demo/img/blog/ai-product-description-risks/2.jpg" alt="印刷した仕様書と画面の商品ページ下書きを一行ずつ照合する担当者の手元（イメージ）" width="1200" height="675" loading="lazy" decoding="async"></p>
+<h2 id="aiや外注に任せても表示の責任は販売者側に残る"><span class="heading-number">3.</span>AIや外注に任せても表示の責任は販売者側に残る</h2>
+<h3 id="景品表示法上の表示主体"><span class="heading-number">3-1.</span>景品表示法上の表示主体</h3>
+<p>消費者庁の<a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/representation/">景品表示法に関するQ&amp;A</a>では、表示内容の決定に関与した事業者について、「他の者にその決定をゆだねた場合」も表示主体となり得る旨が示されています。AIや外注先が文章を作成しても、販売者側の説明責任がなくなるわけではありません。</p>
+<p>また、不実証広告規制では、表示の裏付けとなる合理的な根拠を示す資料の提出を求められた場合、15日以内に提出する必要があり、提出できなければ不当表示とみなされると説明されています。機能、効果、性能などを訴求する文は、公開前に根拠資料と結び付けて保管します。</p>
+<p>これは一般的な運用上の考え方であり、個別商品の法的評価を示すものではありません。表示の適否に迷う場合は、文章を自己判断で掲載せず、弁護士など適切な専門家へ相談してください。</p>
+<h3 id="薬機法第66条の対象"><span class="heading-number">3-2.</span>薬機法第66条の対象</h3>
+<p>薬機法第66条は「何人も」と規定しており、虚偽または誇大な広告の禁止対象を製造者や販売者だけに限定していません。広告文を作る担当者や委託先を含め、表現に関わる側が慎重に扱う必要があります。</p>
+<p>東京都保健医療局の<a href="https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/kijyun_2">医薬品等適正広告基準に関する資料</a>では、化粧品の表現は平成23年の通知で示された効能の範囲を超えないことや、効能効果・安全性を保証する表現を行わないことが示されています。</p>
+<p>AIには、商品の特徴から治療表現や結果保証を作らせないルールが必要です。ただし、禁止表現の機械的な検出だけでは十分ではないため、該当分野を理解する人が全体の文脈を点検します。</p>
+<h2 id="googleも公開前の点検と付加価値を求めている"><span class="heading-number">4.</span>Googleも公開前の点検と付加価値を求めている</h2>
+<p>Googleの<a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content">生成AIコンテンツに関するガイダンス</a>は、生成AIの出力に誤りが含まれ得るため、公開前に正確性、品質、関連性を評価するよう案内しています。また、利用者への価値を加えずに大量のページを作る行為は、スパムポリシー上の「scaled content abuse」に該当する可能性があります。</p>
+<p>これはAIコンテンツそのものを禁止する趣旨ではありません。商品名や色だけを入れ替えた説明を量産するのではなく、サイズの選び方、利用条件、制限事項、バリエーションの違いなど、購入判断に必要な情報を加えることが重要です。</p>
+<p>Google Merchant Centerでは、AIで生成したタイトルや説明に対して、<a href="https://support.google.com/merchants/answer/14743464?hl=ja">structured_titleとstructured_descriptionを使用する案内</a>があります。商品ページだけでなく、商品フィード側の記載方法も運用に含めてください。</p>
+<h2 id="aiで商品の説明をしてもらう方法"><span class="heading-number">5.</span>AIで商品の説明をしてもらう方法</h2>
+<p>AIに商品の説明文を作ってもらうとき、最初に行うべきことはプロンプトの工夫ではなく、商品データの整備です。入力項目として、次の情報を用意します。</p>
+<ul>
+<li>商品名、型番、素材、寸法、重量、色、成分、数量</li>
+<li>付属品、対応機種、使用方法、使用上の注意</li>
+<li>対象顧客と具体的な利用場面</li>
+<li>使用禁止の表現と、根拠のない訴求文</li>
+<li>掲載先、文字数、文章構成、表記ルール</li>
+</ul>
+<p>出力は「元データにある事実」「事実から説明できる利点」「根拠が不足している内容」「担当者による点検が必要な文」に分けると扱いやすくなります。情報が不足している場合は、推測せず「記載不可」と返すよう指示します。</p>
+<p>一方、未発表商品、原価、仕入条件、契約情報、個人情報、利用許可のない社内資料は入力対象から外します。競合店舗の文章をコピーして、似た表現へ書き換えさせる使い方も避けてください。</p>
+<p>AIを導入する前に、入力形式、正規データ、表記ルールをそろえる必要があります。<a href="https://wacraft-jp.com/blog/business-standardization/">業務標準化の考え方</a>を踏まえ、担当者ごとに異なる作り方を統一してから自動化すると、修正の手戻りを抑えやすくなります。</p>
+<h2 id="商品説明文作成をaiと人でどう分担するか"><span class="heading-number">6.</span>商品説明文作成をAIと人でどう分担するか</h2>
+<p>商品説明文の作成は、次の5工程に分けて担当を決めます。重要なのは操作の分担ではなく、誰が根拠を整え、誰が公開を決定するかを明文化することです。</p>
+<table>
+<thead>
+<tr>
+<th>工程</th>
+<th>主担当</th>
+<th>実施内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>商品データ整備</td>
+<td>人</td>
+<td>正規データ、単位、必須項目、根拠資料を整える</td>
+</tr>
+<tr>
+<td>下書き生成</td>
+<td>AI</td>
+<td>指定した構成、文字数、掲載先に合わせて文章化する</td>
+</tr>
+<tr>
+<td>仕様との照合</td>
+<td>AIで一次照合＋人</td>
+<td>差異を機械で抽出し、重要項目と推論部分を人が読む</td>
+</tr>
+<tr>
+<td>表現・法令の点検</td>
+<td>人</td>
+<td>広告表現、薬機法、著作権、モール規約を見直す</td>
+</tr>
+<tr>
+<td>公開と修正記録</td>
+<td>人が決定</td>
+<td>掲載可否を決め、根拠、版、変更履歴を保存する</td>
+</tr>
+</tbody></table>
+<p><img src="/wacraft-redesign-demo/img/blog/ai-product-description-risks/3.jpg" alt="商品データ整備、下書き生成、仕様との照合、表現・法令の点検、公開と修正記録の5工程をAIと人に割り振った分担図" width="1200" height="800" loading="lazy" decoding="async"></p>
+<p>AIエージェントは、決められたデータの取得、下書き生成、不足項目へのフラグ付け、承認待ち一覧の作成までをつなげられます。ただし、販売ページへ自動反映させず、「下書き」「要修正」「公開可」などの状態を設け、公開可へ変更できる権限は人に限定します。</p>
+<h2 id="商品ジャンル別に点検レベルを変える"><span class="heading-number">7.</span>商品ジャンル別に点検レベルを変える</h2>
+<p>すべての商品に同じ工程を適用すると、高リスク商品への点検が不足する一方、低リスク商品では作業が過剰になり得ます。次の表は法的基準ではなく、商品説明文を運用するための実務上の提案です。</p>
+<table>
+<thead>
+<tr>
+<th>商品ジャンル</th>
+<th>重く見る理由</th>
+<th>点検レベルの目安</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>食品・健康・化粧品</td>
+<td>効能や安全性の表現が法令に触れやすい</td>
+<td>人が全件の全文を読み、成分、効能、安全性に関する文を重点的に見る</td>
+</tr>
+<tr>
+<td>家電・サイズや適合が重要な商品</td>
+<td>数値の誤りが返品や事故につながる</td>
+<td>型番、仕様、寸法、対応条件を元データと全件照合する</td>
+</tr>
+<tr>
+<td>雑貨・日用品</td>
+<td>表現の影響は比較的小さい</td>
+<td>機械でデータ差分を抽出し、人が抜き取りで読む</td>
+</tr>
+</tbody></table>
+<p><img src="/wacraft-redesign-demo/img/blog/ai-product-description-risks/4.jpg" alt="食品・健康・化粧品、家電・サイズや適合が重要な商品、雑貨・日用品の3ジャンル別に点検の深さを比較した図" width="1200" height="800" loading="lazy" decoding="async"></p>
+<p>元データが安定していない商品、新商品、バリエーションが多い商品、機能性を訴求する商品では、点検レベルを引き上げます。ジャンルだけでなく、データ品質と表現リスクも基準に運用を変えることが大切です。</p>
+<h2 id="公開前チェックリスト8項目"><span class="heading-number">8.</span>公開前チェックリスト8項目</h2>
+<p>公開担当者がそのまま使えるよう、点検項目を8つに絞ると次のようになります。</p>
+<ol>
+<li>商品名、型番、素材、サイズ、重量、数量は元データと一致しているか</li>
+<li>元データに存在せず、AIだけが推論した内容はないか</li>
+<li>効果、機能、耐久性、優位性を述べる文に根拠資料があるか</li>
+<li>景品表示法や薬機法について専門家の判断が必要な表現はないか</li>
+<li>メーカー、競合店舗、他サイトの特徴的な文章と過度に似ていないか</li>
+<li>選び方や使用条件など、その商品固有の情報が含まれているか</li>
+<li>入力データに未発表情報、個人情報、社外秘が含まれていないか</li>
+<li>公開責任者が掲載可否を決め、データソース、版、修正履歴を保存したか</li>
+</ol>
+<h2 id="wacraftに商品説明文の運用を相談する"><span class="heading-number">9.</span>WA+CRAFTに商品説明文の運用を相談する</h2>
+<p>WA+CRAFTでは、楽天・Amazon・Yahoo!ショッピングにおける商品登録、説明文作成、商品情報の更新について、<a href="https://wacraft-jp.com/solutions/">EC業務に合わせた支援</a>をご提案しています。ダナンの日本語対応可能なベトナム人チームが、商品データの整理、下書き作成、点検待ちフローの設計など、必要な範囲から対応します。</p>
+<p>最初から全商品を移行する必要はありません。特定の商品群や一部工程から始めたい場合も、現在のデータ形式と公開手順を伺ったうえで進め方を整理します。<a href="https://wacraft-jp.com/contact/">商品説明文の作成・更新についてWA+CRAFTへご相談ください</a>。</p>
+30:["$","div",null,{"className":"blog-post-body","dangerouslySetInnerHTML":{"__html":"$36"}}]
+31:["$","aside",null,{"aria-labelledby":"blog-post-about-title","className":"blog-post-about","children":[["$","p",null,{"id":"blog-post-about-title","className":"blog-post-about-title","children":"WA+CRAFTについて"}],["$","p",null,{"className":"blog-post-about-text","children":"日本語対応可能なベトナムチームとAI・業務改善を組み合わせ、EC運営、BPO・業務改善、デジタルマーケティング、動画制作、営業支援まで、必要な業務を柔軟に組み合わせて支援します。"}],["$","div",null,{"className":"cta-section","children":[["$","$L16",null,{"href":"/contact/","className":"btn-primary","children":"お問い合わせ →"}],["$","$L16",null,{"href":"/solutions/","className":"btn-outline","children":"サービス一覧を見る"}]]}]]}]
+32:["$","section",null,{"aria-labelledby":"blog-related-title","className":"blog-related","children":[["$","h2",null,{"id":"blog-related-title","className":"blog-related-title","children":"関連記事"}],["$","ul",null,{"className":"blog-related-list","children":[["$","li","ai-agent-data-leak-risks",{"children":["$","$L16",null,{"href":"/blog/ai-agent-data-leak-risks/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/img/blog/ai-agent-data-leak-risks/thumbnail.jpg","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-11-24T00:00:00.000Z","children":"2026年11月24日"}],["$","span",null,{"className":"blog-related-heading","children":"AIエージェントの情報漏洩対策｜中小企業が防ぐべき5つの漏洩経路"}],["$","span",null,{"className":"blog-related-summary","children":"AIエージェントの情報漏洩対策を、専任部門のない中小企業向けに整理。入力・権限・プロンプトインジェクション・無承認送信・委託先という5つの漏洩経路ごとの対策、入力してよい情報の3区分、委託先への質問、誤入力時の初動まで、取り組む順番に沿って解説します。"}]]}]]}]}],["$","li","ai-agent-form-sales",{"children":["$","$L16",null,{"href":"/blog/ai-agent-form-sales/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/img/blog/ai-agent-form-sales/thumbnail.jpg","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-11-06T00:00:00.000Z","children":"2026年11月6日"}],["$","span",null,{"className":"blog-related-heading","children":"フォーム営業をAIエージェントに任せる範囲｜5工程の分担と人が決める点"}],["$","span",null,{"className":"blog-related-summary","children":"AIエージェントでフォーム営業を進めるとき、どこまで任せるべきかを解説します。リスト作成から停止依頼までの5工程について、AIに任せる作業と人が決める事項、残す記録を整理し、CAPTCHAや「営業お断り」の扱い、外注時に聞く質問もまとめました。"}]]}]]}]}],["$","li","ai-agent-task-split",{"children":["$","$L16",null,{"href":"/blog/ai-agent-task-split/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/img/blog/ai-agent-task-split/thumbnail.jpg","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-11-06T00:00:00.000Z","children":"2026年11月6日"}],["$","span",null,{"className":"blog-related-heading","children":"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担"}],["$","span",null,{"className":"blog-related-summary","children":"AIエージェントに任せる業務と人が判断する業務を、影響の大きさ・取り消せるか・ルール化・社外に出るか・データの5つの基準で切り分ける方法を解説。EC運営・SEO・リード獲得の例で4段階の役割分担と権限設計、形だけの承認を防ぐ手順と月次の見直し方を紹介します。"}]]}]]}]}]]}]]}]
+33:["$","p",null,{"className":"blog-post-back","children":["$","$L16",null,{"href":"/blog/","children":["← ","ブログ一覧へ戻る"]}]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+f:{"metadata":[["$","title","0",{"children":"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック | WA+CRAFT"}],["$","meta","1",{"name":"description","content":"商品説明文を生成AIで作るときの注意点を、誤情報、景品表示法・薬機法、著作権、情報漏えいの観点から解説。AIと人の5工程の分担、商品ジャンル別の点検方法、楽天・Amazon・Yahoo!ショッピングへ公開する前のチェックリストまで実務向けに整理します。"}],["$","link","2",{"rel":"canonical","href":"https://wacraft-jp.com/blog/ai-product-description-risks/"}],["$","link","3",{"rel":"alternate","hrefLang":"ja","href":"https://wacraft-jp.com/blog/ai-product-description-risks/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://wacraft-jp.com/en/blog/ai-product-description-risks/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://wacraft-jp.com/blog/ai-product-description-risks/"}],["$","meta","6",{"property":"og:title","content":"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック"}],["$","meta","7",{"property":"og:description","content":"商品説明文を生成AIで作るときの注意点を、誤情報、景品表示法・薬機法、著作権、情報漏えいの観点から解説。AIと人の5工程の分担、商品ジャンル別の点検方法、楽天・Amazon・Yahoo!ショッピングへ公開する前のチェックリストまで実務向けに整理します。"}],["$","meta","8",{"property":"og:url","content":"https://wacraft-jp.com/blog/ai-product-description-risks/"}],["$","meta","9",{"property":"og:site_name","content":"WA+CRAFT"}],["$","meta","10",{"property":"og:locale","content":"ja_JP"}],["$","meta","11",{"property":"og:image","content":"https://wacraft-jp.com/img/blog/ai-product-description-risks/thumbnail.jpg"}],["$","meta","12",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"property":"article:published_time","content":"2026-11-07T00:00:00.000Z"}],["$","meta","15",{"property":"article:modified_time","content":"2026-11-07T00:00:00.000Z"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック"}],["$","meta","18",{"name":"twitter:description","content":"商品説明文を生成AIで作るときの注意点を、誤情報、景品表示法・薬機法、著作権、情報漏えいの観点から解説。AIと人の5工程の分担、商品ジャンル別の点検方法、楽天・Amazon・Yahoo!ショッピングへ公開する前のチェックリストまで実務向けに整理します。"}],["$","meta","19",{"name":"twitter:image","content":"https://wacraft-jp.com/img/blog/ai-product-description-risks/thumbnail.jpg"}]],"error":null,"digest":"$undefined"}
+14:"$f:metadata"

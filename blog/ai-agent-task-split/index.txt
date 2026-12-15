@@ -1,0 +1,207 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+a:I[7150,[],""]
+:HL["/wacraft-redesign-demo/_next/static/css/051e013d82aa914a.css","style"]
+:HL["/wacraft-redesign-demo/_next/static/css/b226f96221d35099.css","style"]
+0:{"P":null,"b":"pziktGtcweMMMs0kWV5LM","p":"/wacraft-redesign-demo","c":["","blog","ai-agent-task-split",""],"i":false,"f":[[["",{"children":["(ja)",{"children":["blog",{"children":[["slug","ai-agent-task-split","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true]}],["",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["(ja)",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wacraft-redesign-demo/_next/static/css/051e013d82aa914a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/wacraft-redesign-demo/_next/static/css/b226f96221d35099.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ja","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"charSet":"utf-8"}],["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0"}],["$","link",null,{"rel":"icon","href":"/assets/img/favicon.svg?v=20260728","type":"image/svg+xml"}],["$","link",null,{"rel":"alternate icon","href":"/assets/img/favicon1.jpg"}],["$","link",null,{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&family=Kosugi+Maru&family=M+PLUS+1p:wght@300;400;500;700&family=M+PLUS+Rounded+1c:wght@300;400;500;700&family=Shippori+Mincho:wght@400;700&family=Sawarabi+Mincho&family=Zen+Maru+Gothic:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/bootstrap/css/bootstrap.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/bootstrap-icons/bootstrap-icons.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/aos/aos.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/glightbox/css/glightbox.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/swiper/swiper-bundle.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/css/main.css?v=20261027"}]]}],["$","body",null,{"className":"index-page","suppressHydrationWarning":true,"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$L4","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$L5","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],{"children":["blog","$L6",{"children":[["slug","ai-agent-task-split","d"],"$L7",{"children":["__PAGE__","$L8",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
+c:I[4431,[],"OutletBoundary"]
+e:I[5278,[],"AsyncMetadataOutlet"]
+10:I[4431,[],"ViewportBoundary"]
+12:I[4431,[],"MetadataBoundary"]
+13:"$Sreact.suspense"
+4:["$","$L3",null,{}]
+5:[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]
+6:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+7:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$Ld",["$","$Le",null,{"promise":"$@f"}]]}]]}]
+9:["$","$1","h",{"children":[null,[["$","$L10",null,{"children":"$L11"}],null],["$","$L12",null,{"children":["$","div",null,{"hidden":true,"children":["$","$13",null,{"fallback":null,"children":"$L14"}]}]}]]}]
+15:I[9352,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],"default"]
+16:I[2619,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],"*"]
+b:[["$","$L15",null,{}],["$","header",null,{"id":"header","className":"header d-flex align-items-center fixed-top","children":["$","div",null,{"className":"container-fluid container-xl position-relative","children":["$","div",null,{"className":"header-shell d-flex align-items-center justify-content-between","children":[["$","$L16",null,{"href":"/","className":"logo d-flex align-items-center","children":["$","img",null,{"src":"/assets/img/logo.svg?v=20260728","alt":"WA+CRAFT logo","className":"logo-img"}]}],["$","nav",null,{"id":"navmenu","className":"navmenu","children":[["$","ul",null,{"children":[[["$","li","recruitment",{"children":["$","$L16",null,{"href":"/recruitment","className":"$undefined","children":"人材紹介・採用支援"}]}],["$","li","consulting",{"children":["$","$L16",null,{"href":"/consulting","className":"$undefined","children":"コンサルティング"}]}],["$","li","sales-crm",{"children":["$","$L16",null,{"href":"/sales-crm","className":"$undefined","children":"営業・CRM支援"}]}],["$","li","works",{"children":["$","$L16",null,{"href":"/works","className":"$undefined","children":"事例"}]}],["$","li","about",{"children":["$","$L16",null,{"href":"/about","className":"$undefined","children":"会社案内"}]}],["$","li","blog",{"children":["$","$L16",null,{"href":"/blog","className":"active","children":"ブログ"}]}]],["$","li",null,{"children":["$","$L16",null,{"href":"/contact","className":"nav-contact-btn","children":"お問い合わせ"}]}],["$","li",null,{"children":["$","$L16",null,{"href":"/en/blog/ai-agent-task-split/","className":"lang-switch","children":"English"}]}]]}],["$","i",null,{"className":"mobile-nav-toggle d-xl-none bi bi-list"}]]}]]}]}]}],["$","main",null,{"className":"main page-blog","children":[null,["$","section",null,{"className":"blog-details section","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担\",\"description\":\"AIエージェントに任せる業務と人が判断する業務を、影響の大きさ・取り消せるか・ルール化・社外に出るか・データの5つの基準で切り分ける方法を解説。EC運営・SEO・リード獲得の例で4段階の役割分担と権限設計、形だけの承認を防ぐ手順と月次の見直し方を紹介します。\",\"datePublished\":\"2026-11-06T00:00:00.000Z\",\"dateModified\":\"2026-11-06T00:00:00.000Z\",\"inLanguage\":\"ja\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://wacraft-jp.com/blog/ai-agent-task-split/\"},\"url\":\"https://wacraft-jp.com/blog/ai-agent-task-split/\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://wacraft-jp.com/#organization\",\"name\":\"WA+CRAFT\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://wacraft-jp.com/#organization\",\"name\":\"WA+CRAFT\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://wacraft-jp.com/assets/img/logo.svg\"}},\"image\":[\"https://wacraft-jp.com/img/blog/ai-agent-task-split/thumbnail.jpg\"]}"}}],["$","div",null,{"className":"container","children":[[["$","nav",null,{"aria-label":"パンくずリスト","className":"blog-breadcrumb","children":["$","ol",null,{"children":[["$","li","/",{"children":["$","$L16",null,{"href":"/","children":"TOP"}]}],["$","li","/blog/",{"children":["$","$L16",null,{"href":"/blog/","children":"ブログ"}]}],["$","li","/blog/ai-agent-task-split/",{"children":["$","span",null,{"aria-current":"page","children":"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担"}]}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"TOP\",\"item\":\"https://wacraft-jp.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ブログ\",\"item\":\"https://wacraft-jp.com/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担\",\"item\":\"https://wacraft-jp.com/blog/ai-agent-task-split/\"}]}"}}]],["$","div",null,{"className":"blog-post-layout has-toc","children":[["$","aside",null,{"className":"blog-post-sidebar","children":["$","nav",null,{"aria-label":"目次","className":"blog-toc blog-toc-sticky","children":[["$","p",null,{"className":"blog-toc-title","children":"目次"}],["$","ul",null,{"children":[["$","li","aiエージェントとは何かチャットボットとの違い",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiエージェントとは何かチャットボットとの違い","children":[["$","span",null,{"className":"blog-toc-number","children":"1."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントとは何か｜チャットボットとの違い"}]]}]}],["$","li","aiに任せる業務と人が判断する業務の基本原則",{"className":"blog-toc-depth-2","children":"$L17"}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]]}]}],"$L22"]}]]}]]}]]}],"$L23","$L24","$L25","$L26"]
+2b:I[1402,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],""]
+17:["$","a",null,{"href":"#aiに任せる業務と人が判断する業務の基本原則","children":[["$","span",null,{"className":"blog-toc-number","children":"2."}],["$","span",null,{"className":"blog-toc-text","children":"AIに任せる業務と人が判断する業務の基本原則"}]]}]
+18:["$","li","役割分担を決める5つの基準",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#役割分担を決める5つの基準","children":[["$","span",null,{"className":"blog-toc-number","children":"3."}],["$","span",null,{"className":"blog-toc-text","children":"役割分担を決める5つの基準"}]]}]}]
+19:["$","li","aiエージェントと人間の役割分担を4段階で決める",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiエージェントと人間の役割分担を4段階で決める","children":[["$","span",null,{"className":"blog-toc-number","children":"4."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントと人間の役割分担を4段階で決める"}]]}]}]
+1a:["$","li","承認しているつもりを防ぐ方法",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#承認しているつもりを防ぐ方法","children":[["$","span",null,{"className":"blog-toc-number","children":"5."}],["$","span",null,{"className":"blog-toc-text","children":"「承認しているつもり」を防ぐ方法"}]]}]}]
+1b:["$","li","自動化バイアスに注意する",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#自動化バイアスに注意する","children":[["$","span",null,{"className":"blog-toc-number","children":"5-1."}],["$","span",null,{"className":"blog-toc-text","children":"自動化バイアスに注意する"}]]}]}]
+1c:["$","li","実質的な承認工程を設計する",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#実質的な承認工程を設計する","children":[["$","span",null,{"className":"blog-toc-number","children":"5-2."}],["$","span",null,{"className":"blog-toc-text","children":"実質的な承認工程を設計する"}]]}]}]
+1d:["$","li","aiエージェントの役割分担を始める4ステップ",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiエージェントの役割分担を始める4ステップ","children":[["$","span",null,{"className":"blog-toc-number","children":"6."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントの役割分担を始める4ステップ"}]]}]}]
+1e:["$","li","よくある質問",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#よくある質問","children":[["$","span",null,{"className":"blog-toc-number","children":"7."}],["$","span",null,{"className":"blog-toc-text","children":"よくある質問"}]]}]}]
+1f:["$","li","aiと人間の役割分担はどのようにするべきですか",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#aiと人間の役割分担はどのようにするべきですか","children":[["$","span",null,{"className":"blog-toc-number","children":"7-1."}],["$","span",null,{"className":"blog-toc-text","children":"AIと人間の役割分担はどのようにするべきですか"}]]}]}]
+20:["$","li","aiエージェントの欠点は何ですか",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#aiエージェントの欠点は何ですか","children":[["$","span",null,{"className":"blog-toc-number","children":"7-2."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントの欠点は何ですか"}]]}]}]
+21:["$","li","wacraftへのご相談",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#wacraftへのご相談","children":[["$","span",null,{"className":"blog-toc-number","children":"8."}],["$","span",null,{"className":"blog-toc-text","children":"WA+CRAFTへのご相談"}]]}]}]
+27:T3099,<p>AIエージェントを導入しても、商品データの更新や記事作成、営業リストの整備が滞り、「どこまで自動化してよいのか分からない」と悩む企業は少なくありません。人手不足や運用コストへの対応を急ぐほど、十分な権限設計をしないまま業務を任せてしまう危険があります。</p>
+<p>結論として、AIエージェントに向くのは、範囲が明確で、失敗しても修正でき、成果物を確認できる業務です。一方、影響が大きい、取り消しにくい、社外へ出る、判断理由を説明する必要がある業務は、人が最終判断を担います。</p>
+<p>以下では、EC運営・サイト運営とSEO・リード獲得を例に、5つの判断基準、4段階の役割分担、導入後の見直し方法を解説します。</p>
+<h2 id="aiエージェントとは何かチャットボットとの違い"><span class="heading-number">1.</span>AIエージェントとは何か｜チャットボットとの違い</h2>
+<p><a href="https://www.soumu.go.jp/main_content/001064279.pdf">AI事業者ガイドライン第1.2版</a>（総務省・経済産業省、令和8年3月31日）では、AIエージェントを「特定の目標を達成するために、環境を感知し自律的に行動するAIシステム」と定義しています。</p>
+<p>主に回答を生成するチャットボットと異なり、AIエージェントは情報収集後にデータを更新したり、文章を投稿・送信したりできます。そのため、生成品質だけでなく、「生成後に何を実行できるか」まで分けて設計しなければなりません。</p>
+<h2 id="aiに任せる業務と人が判断する業務の基本原則"><span class="heading-number">2.</span>AIに任せる業務と人が判断する業務の基本原則</h2>
+<p>AIに任せやすいのは、条件と完了基準が明確で、ルール化できる業務です。誤りがあっても修正や再実行ができ、社外へ出す前に成果物を検証できることも重要です。</p>
+<p>人が判断すべきなのは、顧客・売上・信用への影響が大きい業務や、公開・送信後の撤回が難しい業務です。価格や値引き、クレームへの最終回答、法令の解釈など、理由の説明と責任の所在が求められる判断も人が担います。</p>
+<p>「AIが実行できる」ことは、「実行権限を与えてよい」ことと同義ではありません。<a href="https://wacraft-jp.com/blog/ai-agent-failure-smb/">中小企業のAIエージェント導入が失敗する原因</a>も踏まえ、業務範囲と権限を別々に検討する必要があります。</p>
+<h2 id="役割分担を決める5つの基準"><span class="heading-number">3.</span>役割分担を決める5つの基準</h2>
+<p>感覚ではなく、次の5項目で業務ごとに評価します。</p>
+<table>
+<thead>
+<tr>
+<th>基準</th>
+<th>確認する質問</th>
+<th>AI寄り</th>
+<th>人の判断寄り</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>影響の大きさ</td>
+<td>間違えた場合の影響はどこまで及ぶか</td>
+<td>影響が小さく社内で収まる</td>
+<td>顧客、売上、信用に影響する</td>
+</tr>
+<tr>
+<td>取り消せるか</td>
+<td>実行後に容易に戻せるか</td>
+<td>修正・再実行できる</td>
+<td>送信、公開、条件確定など撤回が難しい</td>
+</tr>
+<tr>
+<td>ルール化できるか</td>
+<td>条件と例外を明文化できるか</td>
+<td>基準が明確で例外が少ない</td>
+<td>文脈、交渉、個別判断が必要</td>
+</tr>
+<tr>
+<td>社外に出るか</td>
+<td>結果が顧客や見込み客に届くか</td>
+<td>社内データや下書きにとどまる</td>
+<td>外部送信または一般公開される</td>
+</tr>
+<tr>
+<td>個人データ・機密を含むか</td>
+<td>機微な情報へ接続するか</td>
+<td>情報を限定・加工できる</td>
+<td>個人データや機密への広い権限が必要</td>
+</tr>
+</tbody></table>
+<p>複数項目が人の判断寄りなら、AIの自動実行ではなく、承認または人による最終判断へ移します。個人データや機密を扱う場合は、担当者だけでなく、AIに付与する閲覧・編集・実行権限も制限します。</p>
+<p><img src="/wacraft-redesign-demo/img/blog/ai-agent-task-split/2.jpg" alt="AIエージェントに任せるか人が判断するかを5つの基準（影響の大きさ・取り消せるか・ルール化・社外に出るか・データ）で比較した図" width="1200" height="800" loading="lazy" decoding="async"></p>
+<h2 id="aiエージェントと人間の役割分担を4段階で決める"><span class="heading-number">4.</span>AIエージェントと人間の役割分担を4段階で決める</h2>
+<p>役割分担は「全自動か手作業か」の二択ではなく、次の4段階で設定します。</p>
+<table>
+<thead>
+<tr>
+<th>段階</th>
+<th>役割分担</th>
+<th>EC・SEO・リード獲得の例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>① AIに任せる</td>
+<td>明確な範囲内で処理し、社外へは出さない</td>
+<td>情報収集、データ整形、商品説明や記事の下書き</td>
+</tr>
+<tr>
+<td>② AIが実行・人が抜き取り確認</td>
+<td>可逆的な反復作業を実行し、人が定期確認する</td>
+<td>商品データの入力チェック、営業リストの重複除去</td>
+</tr>
+<tr>
+<td>③ AIが案を出し人が承認</td>
+<td>送信・公開前に人が内容を確認する</td>
+<td>レビュー返信、商品説明文、SEO記事構成、フォーム営業文面</td>
+</tr>
+<tr>
+<td>④ 人が判断</td>
+<td>AIは整理・提案に限定し、人が決定する</td>
+<td>価格・値引き、送信先の可否、営業お断り対応、クレーム最終回答、公開可否、法令解釈</td>
+</tr>
+</tbody></table>
+<p>同じ商品説明文でも、社内の下書きは①、公開予定の原稿は③、実際に公開するかの判断は④になり得ます。②の抜き取り確認は、次回確認までに重大な影響が発生せず、誤りを検知・修正できる業務に限ります。</p>
+<p><img src="/wacraft-redesign-demo/img/blog/ai-agent-task-split/3.jpg" alt="AIエージェントに任せる範囲を4段階（AIに任せる・抜き取り確認・人が承認・人が判断）に分け、業務例を付けた図" width="1200" height="800" loading="lazy" decoding="async"></p>
+<p>フォーム営業では、文面案を③に置けても、送信先の可否や連絡拒否への対応は人が管理すべきです。法的な扱いを一律に決めず、<a href="https://wacraft-jp.com/blog/form-sales-legal-rules/">フォーム営業の法的な境界線と運用上の注意点</a>もあわせてご覧ください。</p>
+<h2 id="承認しているつもりを防ぐ方法"><span class="heading-number">5.</span>「承認しているつもり」を防ぐ方法</h2>
+<h3 id="自動化バイアスに注意する"><span class="heading-number">5-1.</span>自動化バイアスに注意する</h3>
+<p>承認欄があっても、担当者がAIの案を流し読みして「OK」を押すだけでは、人の判断が機能しているとはいえません。自然な文章ほど誤りを見落とし、システムの出力を正しいと思い込む自動化バイアスが起こり得ます。</p>
+<p>前述のガイドラインは、アウトプットを鵜呑みにせず、承認時には理由や根拠を自分で考えることの重要性を示しています。また、「人間の判断を介在させることにより、…予期せぬ事故を防ぐことも可能」としています。</p>
+<h3 id="実質的な承認工程を設計する"><span class="heading-number">5-2.</span>実質的な承認工程を設計する</h3>
+<p>承認者が確認すべき内容を、業務別のチェックリストにします。ECなら商品仕様・販売条件・誤認表現、SEOなら事実・出典・公開可能性、リード獲得なら送信対象・連絡拒否・個人データの扱いを点検します。</p>
+<p>さらに、誰が、どの出力を、いつ確認し、何を修正したかを記録します。影響の大きい決定では、承認理由も残すことで、問題発生時の追跡と改善が可能になります。</p>
+<p><img src="/wacraft-redesign-demo/img/blog/ai-agent-task-split/4.jpg" alt="AIが作った下書きを、承認前に紙のチェックリストと照らし合わせる担当者（イメージ）" width="1200" height="675" loading="lazy" decoding="async"></p>
+<h2 id="aiエージェントの役割分担を始める4ステップ"><span class="heading-number">6.</span>AIエージェントの役割分担を始める4ステップ</h2>
+<p>まず、次の順序で小さく設計します。</p>
+<ol>
+<li><strong>業務を列挙する</strong><br>「EC運営」ではなく、商品情報収集、データ整形、説明文作成、公開承認など、成果物単位に分けます。業務を「判断」「作業」「確認」の層に分ける考え方は、<a href="https://wacraft-jp.com/blog/ai-bpo-operations/">AI×BPOで運用業務を組み立て直す進め方</a>でも紹介しています。</li>
+<li><strong>5つの基準で評価する</strong><br>影響、可逆性、ルール化、社外送信、データの機密性を低・中・高などで記録します。</li>
+<li><strong>段階とアクセス権を割り当てる</strong><br>権限は「閲覧のみ」「下書き作成」「実行」に分け、必要最小限にします。閲覧が必要という理由だけで、更新・投稿・送信権限まで与えないことが重要です。</li>
+<li><strong>毎月見直す</strong><br>実際の誤り、例外、手修正を振り返ります。ルールが安定し、誤りを検知・取消できるなら段階を上げ、顧客影響や追跡不能な問題が出た場合は段階と権限を下げます。</li>
+</ol>
+<p>初期設定を固定せず、エラー率、修正件数、承認差し戻し、例外対応の内容を継続的に記録し、点検することが、安全な運用につながります。</p>
+<h2 id="よくある質問"><span class="heading-number">7.</span>よくある質問</h2>
+<h3 id="aiと人間の役割分担はどのようにするべきですか"><span class="heading-number">7-1.</span>AIと人間の役割分担はどのようにするべきですか</h3>
+<p>AIには、範囲が明確でルール化でき、取り消しと検証が可能な業務を任せます。影響が大きい、撤回しにくい、社外へ出る、説明責任が必要な業務は人が判断します。</p>
+<p>完全自動化と完全手作業の二択にせず、AI単独、抜き取り確認、人の承認、人の最終判断という4段階で分ける方法が現実的です。</p>
+<h3 id="aiエージェントの欠点は何ですか"><span class="heading-number">7-2.</span>AIエージェントの欠点は何ですか</h3>
+<p>主な欠点は、自動化バイアス、追跡の難しさ、情報の漏えい・誤利用です。ログがなければ、複数工程を自動実行した際に、問題の原因や承認者を特定しにくくなります。</p>
+<p>また、外部サービスとの接続設定や過大なアクセス権により、意図しない情報利用が起こる可能性があります。回答品質だけでなく、行動権限、記録、人による監督まで含めて管理する必要があります。</p>
+<h2 id="wacraftへのご相談"><span class="heading-number">8.</span>WA+CRAFTへのご相談</h2>
+<p>最初から業務全体をAIに任せる必要はありません。一つの業務を5つの基準で評価し、4段階の役割とアクセス権を決め、実際の誤りに応じて調整することが重要です。</p>
+<p>WA+CRAFTでは、AIを活用した<a href="https://wacraft-jp.com/solutions/">EC運営・サイト運営・リード獲得の支援内容</a>をご案内しています。ダナンの日本語対応が可能なベトナム人チームが、AIだけでは任せにくい確認・修正・例外対応を担い、一つの業務から運用設計を支援します。役割分担にお悩みの場合は、<a href="https://wacraft-jp.com/contact/">WA+CRAFTへのご相談</a>をご利用ください。</p>
+22:["$","article",null,{"className":"blog-post","children":[["$","div",null,{"className":"blog-post-meta","children":[["$","span",null,{"className":"blog-post-badge","children":"AIエージェント"}],["$","span",null,{"children":["公開日：",["$","time",null,{"dateTime":"2026-11-06T00:00:00.000Z","children":"2026年11月6日"}]]}],["$","span",null,{"children":["更新日：",["$","time",null,{"dateTime":"2026-11-06T00:00:00.000Z","children":"2026年11月6日"}]]}]]}],["$","h1",null,{"id":"article-title","className":"blog-post-title","children":"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担"}],["$","figure",null,{"className":"blog-post-hero","children":["$","img",null,{"src":"/img/blog/ai-agent-task-split/thumbnail.jpg","alt":"AIエージェントに任せる業務と人が判断する業務の分け方と5つの基準を示した記事のアイキャッチ","width":1200,"height":675,"fetchPriority":"high","decoding":"async"}]}],["$","nav",null,{"aria-label":"目次","className":"blog-toc blog-toc-inline","children":[["$","p",null,{"className":"blog-toc-title","children":"目次"}],["$","ul",null,{"children":[["$","li","aiエージェントとは何かチャットボットとの違い",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiエージェントとは何かチャットボットとの違い","children":[["$","span",null,{"className":"blog-toc-number","children":"1."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントとは何か｜チャットボットとの違い"}]]}]}],["$","li","aiに任せる業務と人が判断する業務の基本原則",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiに任せる業務と人が判断する業務の基本原則","children":[["$","span",null,{"className":"blog-toc-number","children":"2."}],["$","span",null,{"className":"blog-toc-text","children":"AIに任せる業務と人が判断する業務の基本原則"}]]}]}],["$","li","役割分担を決める5つの基準",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#役割分担を決める5つの基準","children":[["$","span",null,{"className":"blog-toc-number","children":"3."}],["$","span",null,{"className":"blog-toc-text","children":"役割分担を決める5つの基準"}]]}]}],["$","li","aiエージェントと人間の役割分担を4段階で決める",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiエージェントと人間の役割分担を4段階で決める","children":[["$","span",null,{"className":"blog-toc-number","children":"4."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントと人間の役割分担を4段階で決める"}]]}]}],["$","li","承認しているつもりを防ぐ方法",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#承認しているつもりを防ぐ方法","children":[["$","span",null,{"className":"blog-toc-number","children":"5."}],["$","span",null,{"className":"blog-toc-text","children":"「承認しているつもり」を防ぐ方法"}]]}]}],["$","li","自動化バイアスに注意する",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#自動化バイアスに注意する","children":[["$","span",null,{"className":"blog-toc-number","children":"5-1."}],["$","span",null,{"className":"blog-toc-text","children":"自動化バイアスに注意する"}]]}]}],["$","li","実質的な承認工程を設計する",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#実質的な承認工程を設計する","children":[["$","span",null,{"className":"blog-toc-number","children":"5-2."}],["$","span",null,{"className":"blog-toc-text","children":"実質的な承認工程を設計する"}]]}]}],["$","li","aiエージェントの役割分担を始める4ステップ",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#aiエージェントの役割分担を始める4ステップ","children":[["$","span",null,{"className":"blog-toc-number","children":"6."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントの役割分担を始める4ステップ"}]]}]}],["$","li","よくある質問",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#よくある質問","children":[["$","span",null,{"className":"blog-toc-number","children":"7."}],["$","span",null,{"className":"blog-toc-text","children":"よくある質問"}]]}]}],["$","li","aiと人間の役割分担はどのようにするべきですか",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#aiと人間の役割分担はどのようにするべきですか","children":[["$","span",null,{"className":"blog-toc-number","children":"7-1."}],["$","span",null,{"className":"blog-toc-text","children":"AIと人間の役割分担はどのようにするべきですか"}]]}]}],["$","li","aiエージェントの欠点は何ですか",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#aiエージェントの欠点は何ですか","children":[["$","span",null,{"className":"blog-toc-number","children":"7-2."}],["$","span",null,{"className":"blog-toc-text","children":"AIエージェントの欠点は何ですか"}]]}]}],["$","li","wacraftへのご相談",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#wacraftへのご相談","children":[["$","span",null,{"className":"blog-toc-number","children":"8."}],["$","span",null,{"className":"blog-toc-text","children":"WA+CRAFTへのご相談"}]]}]}]]}]]}],["$","div",null,{"className":"blog-post-body","dangerouslySetInnerHTML":{"__html":"$27"}}],"$L28","$L29","$L2a"]}]
+23:["$","footer",null,{"id":"footer","className":"footer dark-background","children":[["$","div",null,{"className":"container footer-top","children":["$","div",null,{"className":"row gy-4","children":[["$","div",null,{"className":"col-lg-5 col-md-12 footer-about","children":["$","a",null,{"href":"/","className":"logo d-flex align-items-center flex-direction-column","children":["$","img",null,{"src":"/assets/img/logo.svg?v=20260728","alt":"WA+CRAFT logo","className":"logo-img"}]}]}],["$","div",null,{"className":"col-lg-2 col-6 footer-links","children":[["$","h4",null,{"children":"Menu"}],["$","ul",null,{"children":[["$","li","recruitment",{"children":["$","a",null,{"href":"/recruitment/","children":"人材紹介・採用支援"}]}],["$","li","consulting",{"children":["$","a",null,{"href":"/consulting/","children":"コンサルティング"}]}],["$","li","sales-crm",{"children":["$","a",null,{"href":"/sales-crm/","children":"営業・CRM支援"}]}],["$","li","works",{"children":["$","a",null,{"href":"/works/","children":"事例"}]}],["$","li","about",{"children":["$","a",null,{"href":"/about/","children":"会社案内"}]}],["$","li","blog",{"children":["$","a",null,{"href":"/blog/","children":"ブログ"}]}],["$","li","contact",{"children":["$","a",null,{"href":"/contact/","children":"お問い合わせ"}]}]]}]]}],["$","div",null,{"className":"col-lg-2 col-6 footer-links","children":[["$","h4",null,{"children":"実行サービス"}],["$","ul",null,{"children":[["$","li","ec",{"children":["$","a",null,{"href":"/solutions/#ec","children":"EC運営支援"}]}],["$","li","bpo",{"children":["$","a",null,{"href":"/solutions/#bpo","children":"BPO・業務改善支援"}]}],["$","li","marketing",{"children":["$","a",null,{"href":"/solutions/#marketing","children":"デジタルマーケティング支援"}]}],["$","li","video",{"children":["$","a",null,{"href":"/solutions/#video","children":"動画制作支援"}]}],["$","li","sales",{"children":["$","a",null,{"href":"/solutions/#sales","children":"Sales・CRM支援"}]}]]}]]}],["$","div",null,{"className":"col-lg-3 col-md-12 footer-contact text-center text-md-start","children":[["$","h4",null,{"children":"Contact"}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-geo-alt-fill me-2","aria-hidden":"true"}],"15 Ngo Thi Si Street, Ngu Hanh Son Ward, Da Nang City, Vietnam"]}],["$","p",null,{"className":"mt-4","children":[["$","i",null,{"className":"bi bi-telephone-fill me-2","aria-hidden":"true"}],["$","span",null,{"children":"+84 91 723 1967 (VN)"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-telephone-fill me-2","aria-hidden":"true"}],["$","span",null,{"children":"+81 70 9103 1967 (JP)"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-envelope-fill me-2","aria-hidden":"true"}],["$","a",null,{"href":"mailto:nomoto-t@wacraft-jp.com","children":"nomoto-t@wacraft-jp.com"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-globe me-2","aria-hidden":"true"}],"www.wacraft-jp.com"]}]]}]]}]}],["$","div",null,{"className":"container copyright text-center mt-4"}]]}]
+24:["$","$L16",null,{"href":"/contact/","className":"floating-contact-btn","aria-label":"Contact","children":["$","i",null,{"className":"bi bi-chat-dots-fill"}]}]
+25:["$","a",null,{"href":"#","id":"scroll-top","className":"scroll-top d-flex align-items-center justify-content-center","children":["$","i",null,{"className":"bi bi-arrow-up-short"}]}]
+2c:T71c,(function () {
+          const preloader = document.getElementById('preloader');
+          if (preloader) preloader.remove();
+
+          const body = document.body;
+          const toggleBtn = document.querySelector('.mobile-nav-toggle');
+          if (toggleBtn) {
+            toggleBtn.addEventListener('click', function () {
+              body.classList.toggle('mobile-nav-active');
+              toggleBtn.classList.toggle('bi-list');
+              toggleBtn.classList.toggle('bi-x');
+            });
+          }
+
+          document.querySelectorAll('#navmenu a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              if (body.classList.contains('mobile-nav-active') && toggleBtn) {
+                body.classList.remove('mobile-nav-active');
+                toggleBtn.classList.add('bi-list');
+                toggleBtn.classList.remove('bi-x');
+              }
+            });
+          });
+
+          const scrollTop = document.getElementById('scroll-top');
+          function syncScrollTop() {
+            if (!scrollTop) return;
+            scrollTop.classList.toggle('active', window.scrollY > 100);
+          }
+          if (scrollTop) {
+            scrollTop.addEventListener('click', function (e) {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            syncScrollTop();
+            document.addEventListener('scroll', syncScrollTop);
+          }
+
+          if (typeof AOS !== 'undefined') {
+            if (typeof AOS.refreshHard === 'function') {
+              AOS.refreshHard();
+            } else if (typeof AOS.refresh === 'function') {
+              AOS.refresh();
+            }
+          } else {
+            document.documentElement.classList.add('aos-ready');
+          }
+        })();26:[["$","$L2b",null,{"src":"/assets/vendor/bootstrap/js/bootstrap.bundle.min.js","strategy":"afterInteractive"}],["$","$L2b",null,{"src":"/assets/vendor/aos/aos.js","strategy":"afterInteractive"}],["$","$L2b",null,{"id":"site-init-blog-post","strategy":"afterInteractive","children":"$2c"}]]
+28:["$","aside",null,{"aria-labelledby":"blog-post-about-title","className":"blog-post-about","children":[["$","p",null,{"id":"blog-post-about-title","className":"blog-post-about-title","children":"WA+CRAFTについて"}],["$","p",null,{"className":"blog-post-about-text","children":"日本語対応可能なベトナムチームとAI・業務改善を組み合わせ、EC運営、BPO・業務改善、デジタルマーケティング、動画制作、営業支援まで、必要な業務を柔軟に組み合わせて支援します。"}],["$","div",null,{"className":"cta-section","children":[["$","$L16",null,{"href":"/contact/","className":"btn-primary","children":"お問い合わせ →"}],["$","$L16",null,{"href":"/solutions/","className":"btn-outline","children":"サービス一覧を見る"}]]}]]}]
+29:["$","section",null,{"aria-labelledby":"blog-related-title","className":"blog-related","children":[["$","h2",null,{"id":"blog-related-title","className":"blog-related-title","children":"関連記事"}],["$","ul",null,{"className":"blog-related-list","children":[["$","li","ai-agent-data-leak-risks",{"children":["$","$L16",null,{"href":"/blog/ai-agent-data-leak-risks/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/img/blog/ai-agent-data-leak-risks/thumbnail.jpg","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-11-24T00:00:00.000Z","children":"2026年11月24日"}],["$","span",null,{"className":"blog-related-heading","children":"AIエージェントの情報漏洩対策｜中小企業が防ぐべき5つの漏洩経路"}],["$","span",null,{"className":"blog-related-summary","children":"AIエージェントの情報漏洩対策を、専任部門のない中小企業向けに整理。入力・権限・プロンプトインジェクション・無承認送信・委託先という5つの漏洩経路ごとの対策、入力してよい情報の3区分、委託先への質問、誤入力時の初動まで、取り組む順番に沿って解説します。"}]]}]]}]}],["$","li","ai-product-description-risks",{"children":["$","$L16",null,{"href":"/blog/ai-product-description-risks/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/img/blog/ai-product-description-risks/thumbnail.jpg","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-11-07T00:00:00.000Z","children":"2026年11月7日"}],["$","span",null,{"className":"blog-related-heading","children":"商品説明文を生成AIで作るときの注意点｜AIエージェントに任せる範囲と公開前チェック"}],["$","span",null,{"className":"blog-related-summary","children":"商品説明文を生成AIで作るときの注意点を、誤情報、景品表示法・薬機法、著作権、情報漏えいの観点から解説。AIと人の5工程の分担、商品ジャンル別の点検方法、楽天・Amazon・Yahoo!ショッピングへ公開する前のチェックリストまで実務向けに整理します。"}]]}]]}]}],["$","li","ai-agent-form-sales",{"children":["$","$L16",null,{"href":"/blog/ai-agent-form-sales/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/img/blog/ai-agent-form-sales/thumbnail.jpg","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-11-06T00:00:00.000Z","children":"2026年11月6日"}],["$","span",null,{"className":"blog-related-heading","children":"フォーム営業をAIエージェントに任せる範囲｜5工程の分担と人が決める点"}],["$","span",null,{"className":"blog-related-summary","children":"AIエージェントでフォーム営業を進めるとき、どこまで任せるべきかを解説します。リスト作成から停止依頼までの5工程について、AIに任せる作業と人が決める事項、残す記録を整理し、CAPTCHAや「営業お断り」の扱い、外注時に聞く質問もまとめました。"}]]}]]}]}]]}]]}]
+2a:["$","p",null,{"className":"blog-post-back","children":["$","$L16",null,{"href":"/blog/","children":["← ","ブログ一覧へ戻る"]}]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+f:{"metadata":[["$","title","0",{"children":"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担 | WA+CRAFT"}],["$","meta","1",{"name":"description","content":"AIエージェントに任せる業務と人が判断する業務を、影響の大きさ・取り消せるか・ルール化・社外に出るか・データの5つの基準で切り分ける方法を解説。EC運営・SEO・リード獲得の例で4段階の役割分担と権限設計、形だけの承認を防ぐ手順と月次の見直し方を紹介します。"}],["$","link","2",{"rel":"canonical","href":"https://wacraft-jp.com/blog/ai-agent-task-split/"}],["$","link","3",{"rel":"alternate","hrefLang":"ja","href":"https://wacraft-jp.com/blog/ai-agent-task-split/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://wacraft-jp.com/en/blog/ai-agent-task-split/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://wacraft-jp.com/blog/ai-agent-task-split/"}],["$","meta","6",{"property":"og:title","content":"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担"}],["$","meta","7",{"property":"og:description","content":"AIエージェントに任せる業務と人が判断する業務を、影響の大きさ・取り消せるか・ルール化・社外に出るか・データの5つの基準で切り分ける方法を解説。EC運営・SEO・リード獲得の例で4段階の役割分担と権限設計、形だけの承認を防ぐ手順と月次の見直し方を紹介します。"}],["$","meta","8",{"property":"og:url","content":"https://wacraft-jp.com/blog/ai-agent-task-split/"}],["$","meta","9",{"property":"og:site_name","content":"WA+CRAFT"}],["$","meta","10",{"property":"og:locale","content":"ja_JP"}],["$","meta","11",{"property":"og:image","content":"https://wacraft-jp.com/img/blog/ai-agent-task-split/thumbnail.jpg"}],["$","meta","12",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"property":"article:published_time","content":"2026-11-06T00:00:00.000Z"}],["$","meta","15",{"property":"article:modified_time","content":"2026-11-06T00:00:00.000Z"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"AIエージェントに任せる業務・人が判断する業務｜5つの基準で役割分担"}],["$","meta","18",{"name":"twitter:description","content":"AIエージェントに任せる業務と人が判断する業務を、影響の大きさ・取り消せるか・ルール化・社外に出るか・データの5つの基準で切り分ける方法を解説。EC運営・SEO・リード獲得の例で4段階の役割分担と権限設計、形だけの承認を防ぐ手順と月次の見直し方を紹介します。"}],["$","meta","19",{"name":"twitter:image","content":"https://wacraft-jp.com/img/blog/ai-agent-task-split/thumbnail.jpg"}]],"error":null,"digest":"$undefined"}
+14:"$f:metadata"

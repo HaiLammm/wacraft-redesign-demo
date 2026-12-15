@@ -1,0 +1,201 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+a:I[7150,[],""]
+:HL["/wacraft-redesign-demo/_next/static/css/051e013d82aa914a.css","style"]
+:HL["/wacraft-redesign-demo/_next/static/css/b226f96221d35099.css","style"]
+0:{"P":null,"b":"pziktGtcweMMMs0kWV5LM","p":"/wacraft-redesign-demo","c":["","blog","non-core-operations",""],"i":false,"f":[[["",{"children":["(ja)",{"children":["blog",{"children":[["slug","non-core-operations","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true]}],["",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["(ja)",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wacraft-redesign-demo/_next/static/css/051e013d82aa914a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/wacraft-redesign-demo/_next/static/css/b226f96221d35099.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ja","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"charSet":"utf-8"}],["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1.0"}],["$","link",null,{"rel":"icon","href":"/assets/img/favicon.svg?v=20260728","type":"image/svg+xml"}],["$","link",null,{"rel":"alternate icon","href":"/assets/img/favicon1.jpg"}],["$","link",null,{"rel":"apple-touch-icon","href":"/assets/img/apple-touch-icon.png"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"preconnect","href":"https://fonts.gstatic.com","crossOrigin":""}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&family=Kosugi+Maru&family=M+PLUS+1p:wght@300;400;500;700&family=M+PLUS+Rounded+1c:wght@300;400;500;700&family=Shippori+Mincho:wght@400;700&family=Sawarabi+Mincho&family=Zen+Maru+Gothic:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/bootstrap/css/bootstrap.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/bootstrap-icons/bootstrap-icons.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/aos/aos.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/glightbox/css/glightbox.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/vendor/swiper/swiper-bundle.min.css"}],["$","link",null,{"rel":"stylesheet","href":"/assets/css/main.css?v=20261027"}]]}],["$","body",null,{"className":"index-page","suppressHydrationWarning":true,"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":"$L4","templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$L5","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],{"children":["blog","$L6",{"children":[["slug","non-core-operations","d"],"$L7",{"children":["__PAGE__","$L8",{},null,false]},null,false]},null,false]},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
+c:I[4431,[],"OutletBoundary"]
+e:I[5278,[],"AsyncMetadataOutlet"]
+10:I[4431,[],"ViewportBoundary"]
+12:I[4431,[],"MetadataBoundary"]
+13:"$Sreact.suspense"
+4:["$","$L3",null,{}]
+5:[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:f:0:1:1:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]
+6:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+7:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$Ld",["$","$Le",null,{"promise":"$@f"}]]}]]}]
+9:["$","$1","h",{"children":[null,[["$","$L10",null,{"children":"$L11"}],null],["$","$L12",null,{"children":["$","div",null,{"hidden":true,"children":["$","$13",null,{"fallback":null,"children":"$L14"}]}]}]]}]
+15:I[9352,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],"default"]
+16:I[2619,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],"*"]
+b:[["$","$L15",null,{}],["$","header",null,{"id":"header","className":"header d-flex align-items-center fixed-top","children":["$","div",null,{"className":"container-fluid container-xl position-relative","children":["$","div",null,{"className":"header-shell d-flex align-items-center justify-content-between","children":[["$","$L16",null,{"href":"/","className":"logo d-flex align-items-center","children":["$","img",null,{"src":"/assets/img/logo.svg?v=20260728","alt":"WA+CRAFT logo","className":"logo-img"}]}],["$","nav",null,{"id":"navmenu","className":"navmenu","children":[["$","ul",null,{"children":[[["$","li","recruitment",{"children":["$","$L16",null,{"href":"/recruitment","className":"$undefined","children":"人材紹介・採用支援"}]}],["$","li","consulting",{"children":["$","$L16",null,{"href":"/consulting","className":"$undefined","children":"コンサルティング"}]}],["$","li","sales-crm",{"children":["$","$L16",null,{"href":"/sales-crm","className":"$undefined","children":"営業・CRM支援"}]}],["$","li","works",{"children":["$","$L16",null,{"href":"/works","className":"$undefined","children":"事例"}]}],["$","li","about",{"children":["$","$L16",null,{"href":"/about","className":"$undefined","children":"会社案内"}]}],["$","li","blog",{"children":["$","$L16",null,{"href":"/blog","className":"active","children":"ブログ"}]}]],["$","li",null,{"children":["$","$L16",null,{"href":"/contact","className":"nav-contact-btn","children":"お問い合わせ"}]}],["$","li",null,{"children":["$","$L16",null,{"href":"/en/blog/non-core-operations/","className":"lang-switch","children":"English"}]}]]}],["$","i",null,{"className":"mobile-nav-toggle d-xl-none bi bi-list"}]]}]]}]}]}],["$","main",null,{"className":"main page-blog","children":[null,["$","section",null,{"className":"blog-details section","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"ノンコア業務とは？社内の負担を減らすために知っておきたい外注のメリットと注意点\",\"description\":\"データ入力や資料作成など、事業を支えるノンコア業務。その基本的な考え方とコア業務との違いから、外注するメリットや注意点、外注を検討しやすい業務、BPOという選択肢まで、わかりやすく解説します。\",\"datePublished\":\"2026-10-05T00:00:00.000Z\",\"dateModified\":\"2026-10-05T00:00:00.000Z\",\"inLanguage\":\"ja\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://wacraft-jp.com/blog/non-core-operations/\"},\"url\":\"https://wacraft-jp.com/blog/non-core-operations/\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://wacraft-jp.com/#organization\",\"name\":\"WA+CRAFT\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://wacraft-jp.com/#organization\",\"name\":\"WA+CRAFT\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://wacraft-jp.com/assets/img/logo.svg\"}}}"}}],["$","div",null,{"className":"container","children":[[["$","nav",null,{"aria-label":"パンくずリスト","className":"blog-breadcrumb","children":["$","ol",null,{"children":[["$","li","/",{"children":["$","$L16",null,{"href":"/","children":"TOP"}]}],["$","li","/blog/",{"children":["$","$L16",null,{"href":"/blog/","children":"ブログ"}]}],["$","li","/blog/non-core-operations/",{"children":["$","span",null,{"aria-current":"page","children":"ノンコア業務とは？社内の負担を減らすために知っておきたい外注のメリットと注意点"}]}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"TOP\",\"item\":\"https://wacraft-jp.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ブログ\",\"item\":\"https://wacraft-jp.com/blog/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"ノンコア業務とは？社内の負担を減らすために知っておきたい外注のメリットと注意点\",\"item\":\"https://wacraft-jp.com/blog/non-core-operations/\"}]}"}}]],["$","div",null,{"className":"blog-post-layout has-toc","children":[["$","aside",null,{"className":"blog-post-sidebar","children":["$","nav",null,{"aria-label":"目次","className":"blog-toc blog-toc-sticky","children":[["$","p",null,{"className":"blog-toc-title","children":"目次"}],["$","ul",null,{"children":[["$","li","1-ノンコア業務とはコア業務との違い",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#1-ノンコア業務とはコア業務との違い","children":[null,["$","span",null,{"className":"blog-toc-text","children":"1. ノンコア業務とは？コア業務との違い"}]]}]}],["$","li","11-ノンコア業務の定義",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#11-ノンコア業務の定義","children":[null,["$","span",null,{"className":"blog-toc-text","children":"1.1 ノンコア業務の定義"}]]}]}],["$","li","12-コア業務との違い",{"className":"blog-toc-depth-3","children":"$L17"}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}]]}]}],"$L22"]}]]}]]}]]}],"$L23","$L24","$L25","$L26"]
+2b:I[1402,["753","static/chunks/753-34cb3577caaf3cf5.js","284","static/chunks/app/(ja)/blog/%5Bslug%5D/page-a6d010b271865a69.js"],""]
+17:["$","a",null,{"href":"#12-コア業務との違い","children":[null,["$","span",null,{"className":"blog-toc-text","children":"1.2 コア業務との違い"}]]}]
+18:["$","li","2-なぜノンコア業務の見直しが重要なのか",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#2-なぜノンコア業務の見直しが重要なのか","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2. なぜノンコア業務の見直しが重要なのか？"}]]}]}]
+19:["$","li","21-限られた人材を有効に活用するため",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#21-限られた人材を有効に活用するため","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2.1 限られた人材を有効に活用するため"}]]}]}]
+1a:["$","li","22-コア業務への集中を妨げる可能性があるため",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#22-コア業務への集中を妨げる可能性があるため","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2.2 コア業務への集中を妨げる可能性があるため"}]]}]}]
+1b:["$","li","23-業務の属人化を防ぐため",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#23-業務の属人化を防ぐため","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2.3 業務の属人化を防ぐため"}]]}]}]
+1c:["$","li","3-ノンコア業務を外注するメリットとは",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#3-ノンコア業務を外注するメリットとは","children":[null,["$","span",null,{"className":"blog-toc-text","children":"3. ノンコア業務を外注するメリットとは？"}]]}]}]
+1d:["$","li","4-どのようなノンコア業務を外注すべき",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#4-どのようなノンコア業務を外注すべき","children":[null,["$","span",null,{"className":"blog-toc-text","children":"4. どのようなノンコア業務を外注すべき？"}]]}]}]
+1e:["$","li","5-ノンコア業務の外注を成功させるポイント",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#5-ノンコア業務の外注を成功させるポイント","children":[null,["$","span",null,{"className":"blog-toc-text","children":"5. ノンコア業務の外注を成功させるポイント"}]]}]}]
+1f:["$","li","6-外注とbpoは何が違う業務改善まで考えるならbpoという選択肢",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#6-外注とbpoは何が違う業務改善まで考えるならbpoという選択肢","children":[null,["$","span",null,{"className":"blog-toc-text","children":"6. 外注とBPOは何が違う？業務改善まで考えるならBPOという選択肢"}]]}]}]
+20:["$","li","7-wacraftが支援するノンコア業務のbpo",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#7-wacraftが支援するノンコア業務のbpo","children":[null,["$","span",null,{"className":"blog-toc-text","children":"7. Wa+Craftが支援するノンコア業務のBPO"}]]}]}]
+21:["$","li","まとめ",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#まとめ","children":[null,["$","span",null,{"className":"blog-toc-text","children":"まとめ"}]]}]}]
+27:T2ed8,<p>日々の業務の中には、売上やサービスの提供に直接関わる仕事だけでなく、データ入力や情報整理、資料作成など、事業を支えるさまざまな業務があります。</p>
+<p>こうした業務は必要不可欠である一方、担当者の時間や社内リソースを多く使うことがあります。</p>
+<p>特に、人手不足や業務量の増加に悩む企業では、すべての業務を社内だけで対応することが難しくなっています。</p>
+<p>そこで注目されているのが、ノンコア業務の整理と外注です。</p>
+<p>本記事では、ノンコア業務の基本的な考え方から、外注するメリットや注意点、外注を検討しやすい業務まで、わかりやすく解説します。</p>
+<h2 id="1-ノンコア業務とはコア業務との違い">1. ノンコア業務とは？コア業務との違い</h2>
+<p>企業では、売上や顧客への価値提供に直接関わる業務だけでなく、それらを支えるさまざまな業務が発生します。こうした業務のなかには、企業の中核となる業務と、それを支えるノンコア業務があります。</p>
+<h3 id="11-ノンコア業務の定義">1.1 ノンコア業務の定義</h3>
+<p>ノンコア業務とは、企業の事業活動に必要ではあるものの、会社の中核となる価値提供や売上に直接つながりにくい業務を指します。</p>
+<p>例えば、データ入力、情報収集、資料作成、定型的な事務作業などが挙げられます。</p>
+<p>ただし、「<strong>ノンコア＝重要ではない</strong>」という意味ではありません。これらの業務も、日々の事業を円滑に進めるために欠かせないものです。</p>
+<p>近年では、人手不足や業務効率化への対応として、こうしたノンコア業務を整理し、外部の専門会社へ委託する企業も増えています。</p>
+<h3 id="12-コア業務との違い">1.2 コア業務との違い</h3>
+<p>コア業務とは、企業の競争力や売上、顧客への価値提供に直接関係する業務です。</p>
+<p>例えば、営業戦略の立案、商品開発、顧客との重要な商談、経営判断などが該当します。</p>
+<p>一方、ノンコア業務は、こうしたコア業務を支える役割を持っています。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>コア業務</th>
+<th>ノンコア業務</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>主な役割</td>
+<td>価値提供・売上・競争力につながる</td>
+<td>コア業務を支える</td>
+</tr>
+<tr>
+<td>判断の重要度</td>
+<td>高い傾向</td>
+<td>比較的低い傾向</td>
+</tr>
+<tr>
+<td>定型化</td>
+<td>難しい場合が多い</td>
+<td>しやすい場合が多い</td>
+</tr>
+<tr>
+<td>外注</td>
+<td>業務内容によって判断</td>
+<td>しやすい場合が多い</td>
+</tr>
+</tbody></table>
+<p>※ <em>ただし、どの業務がコア・ノンコアになるかは、企業の事業内容や組織体制によって異なります。</em></p>
+<h2 id="2-なぜノンコア業務の見直しが重要なのか">2. なぜノンコア業務の見直しが重要なのか？</h2>
+<p>ノンコア業務は、毎日少しずつ発生するため、一つひとつは大きな負担に見えないこともあります。</p>
+<p>しかし、複数の業務が積み重なることで、担当者の時間を大きく消費しているケースがあります。</p>
+<h3 id="21-限られた人材を有効に活用するため">2.1 限られた人材を有効に活用するため</h3>
+<p>企業にとって、人材や時間は限られた経営資源です。</p>
+<p>担当者がデータ入力や情報整理などに多くの時間を使っていると、本来取り組むべき営業活動や企画、顧客対応などに十分な時間を使えなくなる可能性があります。</p>
+<p>そのため、まず社内の業務を整理し、「<strong>社内で対応すべき業務</strong>」と「<strong>外部に任せられる業務</strong>」を分けることが重要です。</p>
+<h3 id="22-コア業務への集中を妨げる可能性があるため">2.2 コア業務への集中を妨げる可能性があるため</h3>
+<p>ノンコア業務そのものが問題なのではありません。</p>
+<p>問題になるのは、ノンコア業務に時間を取られることで、コア業務に集中できなくなることです。</p>
+<p>例えば、営業担当者が営業活動よりも顧客データの整理やリスト作成に多くの時間を使っている場合、業務全体の効率を見直す余地があります。</p>
+<h3 id="23-業務の属人化を防ぐため">2.3 業務の属人化を防ぐため</h3>
+<p>ノンコア業務は、特定の担当者が長期間担当することで、業務の進め方がその人に依存してしまうことがあります。</p>
+<p>「この作業は○○さんしか分からない」という状態になると、担当者が休んだときや退職したときに、業務が止まるリスクがあります。</p>
+<p>そのため、業務フローを整理し、マニュアル化・標準化することも重要です。</p>
+<h2 id="3-ノンコア業務を外注するメリットとは">3. ノンコア業務を外注するメリットとは？</h2>
+<p>ノンコア業務を適切に外注することで、社内の負担を減らし、業務全体を効率化しやすくなります。</p>
+<ul>
+<li><strong>コア業務に集中しやすくなる</strong>: 定型的な業務を外部に任せることで、社内の担当者は営業や企画、顧客対応など、本来注力すべき業務に時間を使いやすくなります。</li>
+<li><strong>社内の業務負担を軽減できる</strong>: 日々発生する細かな作業を外部に切り出すことで、担当者の作業量を減らし、人手不足への対応にもつながります。</li>
+<li><strong>業務を効率化できる</strong>: 外注をきっかけに業務の手順や進め方を見直すことで、不要な工程を減らしたり、より効率的な方法へ改善したりできます。</li>
+<li><strong>業務の標準化・品質安定につながる</strong>: 業務の手順やルールを整理して外注することで、担当者の経験や感覚に依存しにくい仕組みを作れます。また、専門会社の知識や運用ノウハウを活用することで、業務品質の安定化につながる可能性があります。</li>
+</ul>
+<h2 id="4-どのようなノンコア業務を外注すべき">4. どのようなノンコア業務を外注すべき？</h2>
+<p>では、どのようなノンコア業務を外注するとよいのでしょうか。</p>
+<p>一般的には、以下のような特徴を持つ業務から検討するとよいでしょう。</p>
+<ul>
+<li>定型化しやすい業務</li>
+<li>マニュアル化できる業務</li>
+<li>繰り返し発生する業務</li>
+<li>一定のルールに沿って処理できる業務</li>
+<li>専門的な判断を必要としない業務</li>
+<li>コア業務を支える業務</li>
+</ul>
+<p>例えば、日常的に発生する定型業務や、一定のルールに沿って継続的に行う業務、複数の工程をまとめて運用する業務などが挙げられます。</p>
+<p>一方で、経営判断や重要な顧客対応など、自社の競争力や事業の方向性に直接関わる業務については、社内に残すことが基本です。</p>
+<p>重要なのは、「外注できるか」だけで判断するのではなく、自社で対応すべき業務と、外部に任せることで効率化できる業務を整理することです。</p>
+<h2 id="5-ノンコア業務の外注を成功させるポイント">5. ノンコア業務の外注を成功させるポイント</h2>
+<p>外注を成功させるためには、単に業務を外部へ渡すだけではなく、業務そのものを整理することが重要です。</p>
+<ul>
+<li><strong>外注する業務範囲を明確にする</strong>: どこまでを外部に任せ、どこからを社内で対応するのかを明確にします。</li>
+<li><strong>業務フローやルールを整理する</strong>: 作業手順や必要な情報を整理し、誰が担当しても進められる状態にしておきます。</li>
+<li><strong>品質基準を決める</strong>: 納期や確認方法、品質基準などを事前に共有し、認識のずれを防ぎます。</li>
+<li><strong>コミュニケーション方法を決める</strong>: 連絡手段や報告の頻度、担当者を決めて、スムーズに情報共有できる体制を整えます。</li>
+<li><strong>定期的に見直す</strong>: 実際の運用状況を確認し、必要に応じて業務フローや役割分担を改善します。</li>
+</ul>
+<h2 id="6-外注とbpoは何が違う業務改善まで考えるならbpoという選択肢">6. 外注とBPOは何が違う？業務改善まで考えるならBPOという選択肢</h2>
+<p>「業務を外部に任せる」という点では、外注とBPOは似ていますが、委託する範囲や目的に違いがあります。</p>
+<p>外注は、特定の業務や作業を外部に依頼することが一般的です。必要な業務を切り出して任せることで、社内の作業負担を減らせます。</p>
+<p>一方、<strong>BPO（Business Process Outsourcing)</strong> は、特定の作業だけでなく、業務プロセス全体を外部に委託する考え方です。業務の整理や設計、運用、品質管理、改善まで含めて支援する場合があります。</p>
+<p>そのため、単に業務の一部を外部へ任せたい場合は外注、業務全体の効率化や標準化まで進めたい場合はBPOが選択肢となります。</p>
+<h2 id="7-wacraftが支援するノンコア業務のbpo">7. Wa+Craftが支援するノンコア業務のBPO</h2>
+<p>ノンコア業務の外注を検討する際は、単に作業を外部へ任せるだけでなく、業務の整理や標準化、運用方法まで見直すことが重要です。</p>
+<p><strong>Wa+Craft</strong>では、ノンコア業務の一部を単純に代行するだけではなく、業務の整理・標準化から運用、改善までを一貫して支援するBPOサービスを提供しています。</p>
+<p>企業ごとの業務内容や課題に合わせて、業務の整理・設計、日常業務の運用、情報管理、マーケティング・営業活動のサポート、業務フローの改善・効率化など、幅広く支援しています。</p>
+<p>日本語でのコミュニケーションが必要な業務についても、日本語対応が可能なベトナム人材が対応し、企業の業務フローや品質基準に合わせた運用をサポートします。</p>
+<h2 id="まとめ">まとめ</h2>
+<p>ノンコア業務は、企業の事業活動を支える重要な業務です。一方で、時間や人材を多く使っていると、コア業務に十分なリソースを割けなくなる可能性があります。</p>
+<p>まずは社内の業務を整理し、「社内で行う業務」と「外部に任せる業務」を明確にすることが重要です。</p>
+<p>単純な業務の外注だけでなく、業務の標準化や効率化、継続的な改善まで考える場合は、BPOも有効な選択肢となります。</p>
+<p><strong>ノンコア業務のBPOをご検討なら</strong></p>
+<p><strong>Wa+Craft</strong>では、業務の整理・標準化から運用、改善まで、企業ごとの課題に合わせたBPO支援を行っています。ノンコア業務の見直しや外注をご検討の際は、お気軽にご相談ください。</p>
+<p><a href="/wacraft-redesign-demo/contact/">お問い合わせはこちら</a></p>
+22:["$","article",null,{"className":"blog-post","children":[["$","div",null,{"className":"blog-post-meta","children":[null,["$","span",null,{"children":["公開日：",["$","time",null,{"dateTime":"2026-10-05T00:00:00.000Z","children":"2026年10月5日"}]]}],["$","span",null,{"children":["更新日：",["$","time",null,{"dateTime":"2026-10-05T00:00:00.000Z","children":"2026年10月5日"}]]}]]}],["$","h1",null,{"id":"article-title","className":"blog-post-title","children":"ノンコア業務とは？社内の負担を減らすために知っておきたい外注のメリットと注意点"}],null,["$","nav",null,{"aria-label":"目次","className":"blog-toc blog-toc-inline","children":[["$","p",null,{"className":"blog-toc-title","children":"目次"}],["$","ul",null,{"children":[["$","li","1-ノンコア業務とはコア業務との違い",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#1-ノンコア業務とはコア業務との違い","children":[null,["$","span",null,{"className":"blog-toc-text","children":"1. ノンコア業務とは？コア業務との違い"}]]}]}],["$","li","11-ノンコア業務の定義",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#11-ノンコア業務の定義","children":[null,["$","span",null,{"className":"blog-toc-text","children":"1.1 ノンコア業務の定義"}]]}]}],["$","li","12-コア業務との違い",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#12-コア業務との違い","children":[null,["$","span",null,{"className":"blog-toc-text","children":"1.2 コア業務との違い"}]]}]}],["$","li","2-なぜノンコア業務の見直しが重要なのか",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#2-なぜノンコア業務の見直しが重要なのか","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2. なぜノンコア業務の見直しが重要なのか？"}]]}]}],["$","li","21-限られた人材を有効に活用するため",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#21-限られた人材を有効に活用するため","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2.1 限られた人材を有効に活用するため"}]]}]}],["$","li","22-コア業務への集中を妨げる可能性があるため",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#22-コア業務への集中を妨げる可能性があるため","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2.2 コア業務への集中を妨げる可能性があるため"}]]}]}],["$","li","23-業務の属人化を防ぐため",{"className":"blog-toc-depth-3","children":["$","a",null,{"href":"#23-業務の属人化を防ぐため","children":[null,["$","span",null,{"className":"blog-toc-text","children":"2.3 業務の属人化を防ぐため"}]]}]}],["$","li","3-ノンコア業務を外注するメリットとは",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#3-ノンコア業務を外注するメリットとは","children":[null,["$","span",null,{"className":"blog-toc-text","children":"3. ノンコア業務を外注するメリットとは？"}]]}]}],["$","li","4-どのようなノンコア業務を外注すべき",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#4-どのようなノンコア業務を外注すべき","children":[null,["$","span",null,{"className":"blog-toc-text","children":"4. どのようなノンコア業務を外注すべき？"}]]}]}],["$","li","5-ノンコア業務の外注を成功させるポイント",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#5-ノンコア業務の外注を成功させるポイント","children":[null,["$","span",null,{"className":"blog-toc-text","children":"5. ノンコア業務の外注を成功させるポイント"}]]}]}],["$","li","6-外注とbpoは何が違う業務改善まで考えるならbpoという選択肢",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#6-外注とbpoは何が違う業務改善まで考えるならbpoという選択肢","children":[null,["$","span",null,{"className":"blog-toc-text","children":"6. 外注とBPOは何が違う？業務改善まで考えるならBPOという選択肢"}]]}]}],["$","li","7-wacraftが支援するノンコア業務のbpo",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#7-wacraftが支援するノンコア業務のbpo","children":[null,["$","span",null,{"className":"blog-toc-text","children":"7. Wa+Craftが支援するノンコア業務のBPO"}]]}]}],["$","li","まとめ",{"className":"blog-toc-depth-2","children":["$","a",null,{"href":"#まとめ","children":[null,["$","span",null,{"className":"blog-toc-text","children":"まとめ"}]]}]}]]}]]}],["$","div",null,{"className":"blog-post-body","dangerouslySetInnerHTML":{"__html":"$27"}}],"$L28","$L29","$L2a"]}]
+23:["$","footer",null,{"id":"footer","className":"footer dark-background","children":[["$","div",null,{"className":"container footer-top","children":["$","div",null,{"className":"row gy-4","children":[["$","div",null,{"className":"col-lg-5 col-md-12 footer-about","children":["$","a",null,{"href":"/","className":"logo d-flex align-items-center flex-direction-column","children":["$","img",null,{"src":"/assets/img/logo.svg?v=20260728","alt":"WA+CRAFT logo","className":"logo-img"}]}]}],["$","div",null,{"className":"col-lg-2 col-6 footer-links","children":[["$","h4",null,{"children":"Menu"}],["$","ul",null,{"children":[["$","li","recruitment",{"children":["$","a",null,{"href":"/recruitment/","children":"人材紹介・採用支援"}]}],["$","li","consulting",{"children":["$","a",null,{"href":"/consulting/","children":"コンサルティング"}]}],["$","li","sales-crm",{"children":["$","a",null,{"href":"/sales-crm/","children":"営業・CRM支援"}]}],["$","li","works",{"children":["$","a",null,{"href":"/works/","children":"事例"}]}],["$","li","about",{"children":["$","a",null,{"href":"/about/","children":"会社案内"}]}],["$","li","blog",{"children":["$","a",null,{"href":"/blog/","children":"ブログ"}]}],["$","li","contact",{"children":["$","a",null,{"href":"/contact/","children":"お問い合わせ"}]}]]}]]}],["$","div",null,{"className":"col-lg-2 col-6 footer-links","children":[["$","h4",null,{"children":"実行サービス"}],["$","ul",null,{"children":[["$","li","ec",{"children":["$","a",null,{"href":"/solutions/#ec","children":"EC運営支援"}]}],["$","li","bpo",{"children":["$","a",null,{"href":"/solutions/#bpo","children":"BPO・業務改善支援"}]}],["$","li","marketing",{"children":["$","a",null,{"href":"/solutions/#marketing","children":"デジタルマーケティング支援"}]}],["$","li","video",{"children":["$","a",null,{"href":"/solutions/#video","children":"動画制作支援"}]}],["$","li","sales",{"children":["$","a",null,{"href":"/solutions/#sales","children":"Sales・CRM支援"}]}]]}]]}],["$","div",null,{"className":"col-lg-3 col-md-12 footer-contact text-center text-md-start","children":[["$","h4",null,{"children":"Contact"}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-geo-alt-fill me-2","aria-hidden":"true"}],"15 Ngo Thi Si Street, Ngu Hanh Son Ward, Da Nang City, Vietnam"]}],["$","p",null,{"className":"mt-4","children":[["$","i",null,{"className":"bi bi-telephone-fill me-2","aria-hidden":"true"}],["$","span",null,{"children":"+84 91 723 1967 (VN)"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-telephone-fill me-2","aria-hidden":"true"}],["$","span",null,{"children":"+81 70 9103 1967 (JP)"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-envelope-fill me-2","aria-hidden":"true"}],["$","a",null,{"href":"mailto:nomoto-t@wacraft-jp.com","children":"nomoto-t@wacraft-jp.com"}]]}],["$","p",null,{"children":[["$","i",null,{"className":"bi bi-globe me-2","aria-hidden":"true"}],"www.wacraft-jp.com"]}]]}]]}]}],["$","div",null,{"className":"container copyright text-center mt-4"}]]}]
+24:["$","$L16",null,{"href":"/contact/","className":"floating-contact-btn","aria-label":"Contact","children":["$","i",null,{"className":"bi bi-chat-dots-fill"}]}]
+25:["$","a",null,{"href":"#","id":"scroll-top","className":"scroll-top d-flex align-items-center justify-content-center","children":["$","i",null,{"className":"bi bi-arrow-up-short"}]}]
+2c:T71c,(function () {
+          const preloader = document.getElementById('preloader');
+          if (preloader) preloader.remove();
+
+          const body = document.body;
+          const toggleBtn = document.querySelector('.mobile-nav-toggle');
+          if (toggleBtn) {
+            toggleBtn.addEventListener('click', function () {
+              body.classList.toggle('mobile-nav-active');
+              toggleBtn.classList.toggle('bi-list');
+              toggleBtn.classList.toggle('bi-x');
+            });
+          }
+
+          document.querySelectorAll('#navmenu a').forEach(function (link) {
+            link.addEventListener('click', function () {
+              if (body.classList.contains('mobile-nav-active') && toggleBtn) {
+                body.classList.remove('mobile-nav-active');
+                toggleBtn.classList.add('bi-list');
+                toggleBtn.classList.remove('bi-x');
+              }
+            });
+          });
+
+          const scrollTop = document.getElementById('scroll-top');
+          function syncScrollTop() {
+            if (!scrollTop) return;
+            scrollTop.classList.toggle('active', window.scrollY > 100);
+          }
+          if (scrollTop) {
+            scrollTop.addEventListener('click', function (e) {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            syncScrollTop();
+            document.addEventListener('scroll', syncScrollTop);
+          }
+
+          if (typeof AOS !== 'undefined') {
+            if (typeof AOS.refreshHard === 'function') {
+              AOS.refreshHard();
+            } else if (typeof AOS.refresh === 'function') {
+              AOS.refresh();
+            }
+          } else {
+            document.documentElement.classList.add('aos-ready');
+          }
+        })();26:[["$","$L2b",null,{"src":"/assets/vendor/bootstrap/js/bootstrap.bundle.min.js","strategy":"afterInteractive"}],["$","$L2b",null,{"src":"/assets/vendor/aos/aos.js","strategy":"afterInteractive"}],["$","$L2b",null,{"id":"site-init-blog-post","strategy":"afterInteractive","children":"$2c"}]]
+28:["$","aside",null,{"aria-labelledby":"blog-post-about-title","className":"blog-post-about","children":[["$","p",null,{"id":"blog-post-about-title","className":"blog-post-about-title","children":"WA+CRAFTについて"}],["$","p",null,{"className":"blog-post-about-text","children":"日本語対応可能なベトナムチームとAI・業務改善を組み合わせ、EC運営、BPO・業務改善、デジタルマーケティング、動画制作、営業支援まで、必要な業務を柔軟に組み合わせて支援します。"}],["$","div",null,{"className":"cta-section","children":[["$","$L16",null,{"href":"/contact/","className":"btn-primary","children":"お問い合わせ →"}],["$","$L16",null,{"href":"/solutions/","className":"btn-outline","children":"サービス一覧を見る"}]]}]]}]
+29:["$","section",null,{"aria-labelledby":"blog-related-title","className":"blog-related","children":[["$","h2",null,{"id":"blog-related-title","className":"blog-related-title","children":"関連記事"}],["$","ul",null,{"className":"blog-related-list","children":[["$","li","business-standardization",{"children":["$","$L16",null,{"href":"/blog/business-standardization/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/assets/img/logo-mark.svg","alt":"","className":"blog-related-placeholder"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-10-05T00:00:00.000Z","children":"2026年10月5日"}],["$","span",null,{"className":"blog-related-heading","children":"業務標準化とは？属人化を防ぎ、業務効率化につなげる進め方とBPO活用を解説"}],["$","span",null,{"className":"blog-related-summary","children":"誰が担当しても同じ手順で、一定の品質・成果を出せる状態をつくる業務標準化。その意味や必要性、よくある課題、進め方の5つのステップに加え、BPOを活用して業務標準化を進める方法を解説します。"}]]}]]}]}],["$","li","ai-bpo-operations",{"children":["$","$L16",null,{"href":"/blog/ai-bpo-operations/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/assets/img/japan1.png","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-09-24T00:00:00.000Z","children":"2026年9月24日"}],["$","span",null,{"className":"blog-related-heading","children":"AI×BPOで運用業務を組み立て直す:WA+CRAFTの進め方"}],["$","span",null,{"className":"blog-related-summary","children":"EC運営・SEO・SNS・動画制作の実務を、AIと専門チームで分担する設計手順。どこを自動化し、どこに人を残すかの判断基準をまとめました。"}]]}]]}]}],["$","li","ai-agent-data-leak-risks",{"children":["$","$L16",null,{"href":"/blog/ai-agent-data-leak-risks/","className":"blog-related-item","children":[["$","span",null,{"className":"blog-related-thumb","children":["$","img",null,{"src":"/img/blog/ai-agent-data-leak-risks/thumbnail.jpg","alt":"","loading":"lazy","decoding":"async"}]}],["$","span",null,{"className":"blog-related-text","children":[["$","time",null,{"dateTime":"2026-11-24T00:00:00.000Z","children":"2026年11月24日"}],["$","span",null,{"className":"blog-related-heading","children":"AIエージェントの情報漏洩対策｜中小企業が防ぐべき5つの漏洩経路"}],["$","span",null,{"className":"blog-related-summary","children":"AIエージェントの情報漏洩対策を、専任部門のない中小企業向けに整理。入力・権限・プロンプトインジェクション・無承認送信・委託先という5つの漏洩経路ごとの対策、入力してよい情報の3区分、委託先への質問、誤入力時の初動まで、取り組む順番に沿って解説します。"}]]}]]}]}]]}]]}]
+2a:["$","p",null,{"className":"blog-post-back","children":["$","$L16",null,{"href":"/blog/","children":["← ","ブログ一覧へ戻る"]}]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+f:{"metadata":[["$","title","0",{"children":"ノンコア業務とは？社内の負担を減らすために知っておきたい外注のメリットと注意点 | WA+CRAFT"}],["$","meta","1",{"name":"description","content":"データ入力や資料作成など、事業を支えるノンコア業務。その基本的な考え方とコア業務との違いから、外注するメリットや注意点、外注を検討しやすい業務、BPOという選択肢まで、わかりやすく解説します。"}],["$","link","2",{"rel":"canonical","href":"https://wacraft-jp.com/blog/non-core-operations/"}],["$","link","3",{"rel":"alternate","hrefLang":"ja","href":"https://wacraft-jp.com/blog/non-core-operations/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://wacraft-jp.com/en/blog/non-core-operations/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://wacraft-jp.com/blog/non-core-operations/"}],["$","meta","6",{"property":"og:title","content":"ノンコア業務とは？社内の負担を減らすために知っておきたい外注のメリットと注意点"}],["$","meta","7",{"property":"og:description","content":"データ入力や資料作成など、事業を支えるノンコア業務。その基本的な考え方とコア業務との違いから、外注するメリットや注意点、外注を検討しやすい業務、BPOという選択肢まで、わかりやすく解説します。"}],["$","meta","8",{"property":"og:url","content":"https://wacraft-jp.com/blog/non-core-operations/"}],["$","meta","9",{"property":"og:site_name","content":"WA+CRAFT"}],["$","meta","10",{"property":"og:locale","content":"ja_JP"}],["$","meta","11",{"property":"og:image","content":"https://wacraft-jp.com/assets/img/og-default.png"}],["$","meta","12",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"property":"article:published_time","content":"2026-10-05T00:00:00.000Z"}],["$","meta","15",{"property":"article:modified_time","content":"2026-10-05T00:00:00.000Z"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"ノンコア業務とは？社内の負担を減らすために知っておきたい外注のメリットと注意点"}],["$","meta","18",{"name":"twitter:description","content":"データ入力や資料作成など、事業を支えるノンコア業務。その基本的な考え方とコア業務との違いから、外注するメリットや注意点、外注を検討しやすい業務、BPOという選択肢まで、わかりやすく解説します。"}],["$","meta","19",{"name":"twitter:image","content":"https://wacraft-jp.com/assets/img/og-default.png"}]],"error":null,"digest":"$undefined"}
+14:"$f:metadata"
